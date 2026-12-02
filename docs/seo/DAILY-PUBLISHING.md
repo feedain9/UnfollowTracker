@@ -9,7 +9,7 @@ Autorisation du propriétaire le 5 octobre 2026 : rédaction et publication auto
 - Blog : `https://unfollow.yadulink.com/fr/blog/` et `/en/blog/`.
 - Cloudflare Pages : projet `unfollowtracker`, build `node scripts/build-site.js --production`, sortie `dist/site`, variable `SKIP_DEPENDENCY_INSTALL=true`.
 - Chaque push sur `main` déclenche le déploiement. Aucun token Cloudflare ni service payant de génération n’est nécessaire dans le dépôt.
-- L’automatisation Superset utilise l’agent Codex du poste. Le Mac et Superset doivent être disponibles pour une exécution locale ; l’hébergement du site reste indépendant du poste.
+- L’automatisation des articles utilise l’agent Claude du poste depuis le 2 décembre 2026 (Codex auparavant) ; celle des guides utilise encore Codex. Le Mac et Superset doivent être disponibles pour une exécution locale ; l’hébergement du site reste indépendant du poste.
 
 ## Contrat d’un article
 
@@ -77,7 +77,7 @@ Chaque jeudi, un seul guide parmi `guides/non-followers/`, `guides/unfollowers-v
 | UnfollowTracker — article (lun, mer, ven) | `5ef77198-81f8-4fbd-b12b-0755ef7f8f05` | `FREQ=WEEKLY;BYDAY=MO,WE,FR;BYHOUR=9;BYMINUTE=0` | [daily-automation-prompt.md](daily-automation-prompt.md) |
 | UnfollowTracker — enrichissement des guides (jeudi) | `e8f8028f-33c8-4922-9c4b-b3c83b9b37aa` | `FREQ=WEEKLY;BYDAY=TH;BYHOUR=9;BYMINUTE=0` | [weekly-guides-prompt.md](weekly-guides-prompt.md) |
 
-Toutes deux : fuseau `Europe/Zurich`, agent `codex`, projet `5758adc0-c190-4011-be97-2e0d193083e4`, espace neuf par exécution. La première, créée le 5 octobre 2026 (premier passage réel validé avec le guide d’export JSON, commit `db04666`), publiait chaque jour jusqu’au 25 octobre ; la seconde a été créée le 25 octobre. Les prompts du dépôt sont la référence : après une modification, la reporter avec `superset automations prompt set <id> --from-file <fichier>`.
+Toutes deux : fuseau `Europe/Zurich`, agent `claude` pour les articles depuis le 2 décembre 2026 (l’exécution Codex de ce jour a échoué : modèle non pris en charge) et `codex` pour les guides, projet `5758adc0-c190-4011-be97-2e0d193083e4`, espace neuf par exécution. La première, créée le 5 octobre 2026 (premier passage réel validé avec le guide d’export JSON, commit `db04666`), publiait chaque jour jusqu’au 25 octobre ; la seconde a été créée le 25 octobre. Les prompts du dépôt sont la référence : après une modification, la reporter avec `superset automations prompt set <id> --from-file <fichier>`.
 
 Commandes de suivi :
 
