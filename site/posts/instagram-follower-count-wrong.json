@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "slug": "instagram-follower-count-wrong",
+  "intent": "comprendre pourquoi le compteur d’abonnés du profil Instagram baisse, varie ou ne correspond pas à la liste lue, distinguer retraits de comptes inauthentiques, filtre de spam et départs réels, et savoir ce que mesurent les chiffres du panneau",
+  "status": "published",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "sources": [
+    {
+      "url": "https://about.instagram.com/blog/announcements/reducing-inauthentic-activity-on-instagram",
+      "title": "Instagram — Reducing Inauthentic Activity on Instagram, retrait des likes, abonnements et commentaires inauthentiques, 19 novembre 2018",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "url": "https://about.fb.com/ltam/news/2023/12/protegiendo-a-los-creadores-de-interacciones-no-deseadas-con-nuevas-herramientas-proactivas-de-seguridad/",
+      "title": "Meta — filtrage des abonnés suspectés de spam et suppression groupée sans alerte, annonce du 13 décembre 2023",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "url": "https://about.fb.com/news/2024/06/protecting-athletes-and-fans-on-our-apps-during-major-sporting-events-this-summer/",
+      "title": "Meta — détection améliorée des faux abonnés et retrait groupé des abonnés spam, 11 juin 2024",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/feedain9/UnfollowTracker/551768e921018d328baea5643acbe624849f0933/src/scripts/content.js",
+      "title": "UnfollowTracker — lecture page par page des listes et arrêt quand Instagram masque une partie d’une liste",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/feedain9/UnfollowTracker/551768e921018d328baea5643acbe624849f0933/src/scripts/popup.js",
+      "title": "UnfollowTracker — chiffres du panneau calculés à partir des listes lues dans le scan complet",
+      "checkedAt": "2026-12-02"
+    }
+  ],
+  "fr": {
+    "title": "Pourquoi mon nombre d’abonnés baisse sur Instagram ?",
+    "description": "Compteur d’abonnés Instagram qui baisse, varie ou ne colle pas à la liste : causes documentées, exemple fictif et vérifications utiles.",
+    "lead": "Un nombre d’abonnés Instagram qui baisse n’est pas forcément un bug ni une vague de désabonnements. Instagram retire régulièrement des abonnements jugés inauthentiques et peut écarter des abonnés suspectés de spam ; des personnes peuvent aussi se désabonner, ou vous pouvez en avoir retiré vous-même. Le compteur affiché sur le profil et la liste que vous parcourez ne sont pas non plus la même donnée. Voici comment distinguer ces cas, avec un exemple fictif, et ce que les chiffres d’UnfollowTracker mesurent réellement.",
+    "sections": [
+      {
+        "heading": "Ce que le compteur du profil ne vous dit pas",
+        "paragraphs": [
+          "Le nombre affiché sous votre photo de profil est un total. Il ne dit ni qui est parti, ni quand, ni pourquoi. Une baisse de cinq abonnés peut correspondre à cinq désabonnements, à cinq comptes retirés par Instagram, à des abonnés que vous avez supprimés, ou à un mélange des trois. Le chiffre seul ne permet pas de trancher.",
+          "Il faut aussi distinguer deux questions souvent confondues : « pourquoi mon compteur a-t-il changé ? » et « qui ne me suit pas en retour ? ». La première porte sur une évolution dans le temps ; la seconde sur la comparaison de deux listes à un instant donné. UnfollowTracker répond uniquement à la seconde."
+        ]
+      },
+      {
+        "heading": "Cause documentée n° 1 : Instagram retire des abonnements inauthentiques",
+        "paragraphs": [
+          "En novembre 2018, Instagram a annoncé commencer à retirer les likes, abonnements et commentaires inauthentiques provenant de comptes qui utilisent des applications tierces pour gonfler leur audience. L’entreprise indiquait détecter ces comptes avec des outils d’apprentissage automatique et prévenir les comptes concernés par un message dans l’application.",
+          "Conséquence pratique : si un compte vous suivait au moyen d’un tel service, cet abonnement peut disparaître sans que la personne se soit désabonnée elle-même. Votre compteur baisse alors sans qu’aucune action humaine visible n’en soit à l’origine. Instagram ne publie pas de calendrier de ces retraits : n’en déduisez pas une date ou un volume précis."
+        ],
+        "sources": [1]
+      },
+      {
+        "heading": "Cause documentée n° 2 : les abonnés suspectés de spam sont mis à part",
+        "paragraphs": [
+          "Meta a présenté en décembre 2023 une détection améliorée des faux abonnés sur Instagram. Les comptes suspectés de spam ou de robot que la plateforme empêche de vous suivre sont filtrés dans un espace séparé, avec les abonnés existants jugés suspects. Vous pouvez approuver ceux qui n’en sont pas, ou les supprimer tous d’un coup ; si vous ne faites rien, les demandes sont supprimées automatiquement. Meta précise que les comptes retirés ne reçoivent pas d’alerte.",
+          "En juin 2024, Meta a rappelé que cette détection permet aux créateurs de retirer des abonnés spam en masse. Si vous ou une personne qui gère votre compte avez utilisé cette option, une baisse nette du compteur est attendue. Elle ne signifie pas que de vraies personnes vous ont quitté."
+        ],
+        "sources": [2, 3]
+      },
+      {
+        "heading": "Les autres causes, plus ordinaires",
+        "paragraphs": [
+          "Les départs réels existent aussi. Une personne peut se désabonner, ou vous pouvez avoir supprimé un abonné, par exemple depuis votre liste. Ces deux actions n’ont pas le même sens : l’article sur la différence entre se désabonner et supprimer un abonné détaille ce que chacune change.",
+          "Enfin, un compteur peut varier légèrement d’un jour à l’autre quand votre audience évolue des deux côtés : quelques arrivées, quelques départs. Une hausse puis une baisse ne révèlent pas à elles seules un problème. Instagram ne documente pas publiquement d’autres mécanismes précis qui expliqueraient chaque écart ; nous n’en inventons pas."
+        ],
+        "bullets": [
+          "Désabonnement d’une personne : l’abonnement disparaît de votre liste d’abonnés.",
+          "Abonné supprimé par vous : même effet sur le compteur, mais c’est votre décision.",
+          "Abonnement inauthentique retiré par Instagram : baisse sans action de la personne.",
+          "Abonné spam filtré ou retiré en masse : baisse attendue, sans alerte envoyée au compte."
+        ]
+      },
+      {
+        "heading": "Un exemple fictif : 412 abonnés lundi, 405 jeudi",
+        "paragraphs": [
+          "Imaginons le compte fictif d’une petite librairie. Lundi, son profil affiche 412 abonnés. Jeudi, il en affiche 405. Entre-temps, la gérante a ouvert la liste des abonnés suspectés de spam et en a retiré quatre ; deux clientes se sont désabonnées ; un compte qui suivait des centaines de profils via un service automatisé ne figure plus dans la liste. Le compteur indique seulement « −7 ».",
+          "Aucun outil ne peut reconstruire ce détail à partir du seul total. Pour savoir qui est parti, il aurait fallu conserver une copie de la liste des abonnés lundi et la comparer à celle de jeudi. Les noms utilisés dans cet exemple n’existent pas ; aucune donnée réelle n’est utilisée."
+        ]
+      },
+      {
+        "heading": "Ce que mesurent les chiffres d’UnfollowTracker",
+        "paragraphs": [
+          "UnfollowTracker lit vos listes d’abonnements et d’abonnés page par page, depuis l’onglet Instagram connecté, puis compare les identifiants des comptes. Les nombres affichés dans le panneau, abonnés, abonnements et comptes qui ne vous suivent pas en retour, sont calculés à partir des comptes effectivement reçus dans ces listes lors du dernier scan complet. Ce ne sont pas des copies du compteur du profil.",
+          "Un léger écart entre le chiffre du panneau et celui du profil ne signifie donc pas forcément qu’un des deux est faux : ils ne proviennent pas de la même lecture et peuvent ne pas dater du même moment. Si Instagram signale qu’il masque une partie d’une liste, ou si la liste cesse d’avancer, le scan s’arrête et le résultat incomplet n’est pas enregistré : le dernier résultat complet reste affiché avec sa date.",
+          "Le scan ne fournit pas d’historique : il ne sait pas qui vous suivait la semaine dernière. Il ne mesure pas non plus l’activité de vos abonnés et ne détecte pas les comptes spam. Il répond à une question précise : parmi les comptes que vous suivez maintenant, lesquels ne vous suivent pas en retour ?"
+        ],
+        "sources": [4, 5]
+      },
+      {
+        "heading": "Que faire quand votre compteur baisse",
+        "paragraphs": [
+          "Ces étapes vous aident à comprendre la situation sans conclure trop vite. Aucune ne demande de partager votre mot de passe."
+        ],
+        "steps": [
+          "Notez le chiffre et la date, sans réagir à une variation d’un seul jour.",
+          "Vérifiez si vous, ou une personne qui gère le compte, avez supprimé des abonnés ou retiré des abonnés suspectés de spam récemment.",
+          "Si vous voulez suivre les départs à l’avenir, conservez régulièrement une copie de vos listes, par exemple avec l’export officiel d’Instagram, et comparez deux copies datées.",
+          "Pour savoir qui ne vous suit pas en retour aujourd’hui, lancez un scan manuel en gardant l’onglet Instagram connecté ouvert, puis vérifiez la date du dernier scan complet.",
+          "Avant de vous désabonner d’un compte, ouvrez son profil : une relation non réciproque n’impose aucune action."
+        ]
+      },
+      {
+        "heading": "Les limites à garder en tête",
+        "paragraphs": [
+          "Les sources officielles consultées décrivent des mécanismes, pas des chiffres : elles n’indiquent ni combien d’abonnements sont retirés, ni à quel rythme. Méfiez-vous de tout service qui promet d’expliquer chaque abonné perdu ou de « récupérer » des abonnés : il n’a pas accès à plus d’informations qu’Instagram n’en donne.",
+          "Évitez aussi les applications qui demandent votre mot de passe pour « analyser » votre audience. L’annonce d’Instagram de 2018 visait précisément les applications tierces utilisées pour gonfler une audience, et les comptes qui continuent à s’en servir peuvent voir leur expérience affectée."
+        ],
+        "sources": [1]
+      }
+    ],
+    "related": [
+      {
+        "label": "Qui ne me suit pas en retour : choisir la bonne méthode",
+        "route": "guides/non-followers/"
+      },
+      {
+        "label": "Pourquoi les compteurs ne donnent pas le nombre de non-réciproques",
+        "route": "blog/instagram-counts-vs-non-reciprocal-accounts/"
+      },
+      {
+        "label": "Abonné fantôme Instagram : que peut-on vérifier ?",
+        "route": "blog/instagram-ghost-followers-meaning/"
+      },
+      {
+        "label": "Se désabonner ou supprimer un abonné : quelle différence ?",
+        "route": "blog/instagram-unfollow-vs-remove-follower/"
+      }
+    ]
+  },
+  "en": {
+    "title": "Why is my Instagram follower count wrong?",
+    "description": "Instagram follower count going down, fluctuating or not matching your list: documented causes, a fictional example and useful checks.",
+    "lead": "An Instagram follower count that drops or looks wrong is not necessarily a glitch or a wave of unfollows. Instagram regularly removes follows it considers inauthentic and can set aside followers it suspects of being spam; people can also unfollow you, or you may have removed some yourself. The number on your profile and the list you scroll through are not the same piece of data either. Here is how to tell these cases apart, with a fictional example, and what UnfollowTracker’s numbers actually measure.",
+    "sections": [
+      {
+        "heading": "What your profile count does not tell you",
+        "paragraphs": [
+          "The number under your profile photo is a total. It does not say who left, when or why. A drop of five followers could mean five unfollows, five accounts removed by Instagram, followers you removed yourself, or a mix of all three. The number alone cannot settle it.",
+          "It also helps to separate two questions that are often confused: “why did my count change?” and “who doesn’t follow me back?” The first is about change over time; the second is about comparing two lists at one moment. UnfollowTracker only answers the second."
+        ]
+      },
+      {
+        "heading": "Documented cause 1: Instagram removes inauthentic follows",
+        "paragraphs": [
+          "In November 2018, Instagram announced it would begin removing inauthentic likes, follows and comments from accounts that use third-party apps to grow their audience. The company said it identified these accounts with machine learning tools and notified affected accounts with an in-app message.",
+          "In practice, if an account followed you through such a service, that follow can disappear even though the person never unfollowed you. Your count goes down with no visible human action behind it. Instagram does not publish a schedule for these removals, so do not infer a specific date or volume."
+        ],
+        "sources": [1]
+      },
+      {
+        "heading": "Documented cause 2: suspected spam followers are set aside",
+        "paragraphs": [
+          "In December 2023, Meta presented improved detection of fake followers on Instagram. Suspected spam or bot accounts that the platform prevents from following you are filtered into a separate place for review, together with existing followers it thinks may be spam. You can approve the ones that are not, or remove them all at once; if you do nothing, the requests are deleted automatically. Meta says removed accounts receive no alert.",
+          "In June 2024, Meta repeated that this detection lets creators remove spam followers in bulk. If you, or someone who manages your account, used that option, a clear drop in the count is expected. It does not mean real people left you."
+        ],
+        "sources": [2, 3]
+      },
+      {
+        "heading": "The other, more ordinary causes",
+        "paragraphs": [
+          "Real departures happen too. Someone can unfollow you, or you may have removed a follower, for example from your list. These two actions do not mean the same thing: the article on unfollowing versus removing a follower explains what each one changes.",
+          "Finally, a count can move slightly from one day to the next as your audience changes in both directions: a few arrivals, a few departures. A rise followed by a fall does not, by itself, reveal a problem. Instagram does not publicly document other specific mechanisms that would explain every gap, and we do not invent any."
+        ],
+        "bullets": [
+          "Someone unfollows you: the follow disappears from your followers list.",
+          "You remove a follower: same effect on the count, but it is your decision.",
+          "Instagram removes an inauthentic follow: a drop without the person doing anything.",
+          "Spam followers filtered or removed in bulk: an expected drop, with no alert sent to the account."
+        ]
+      },
+      {
+        "heading": "A fictional example: 412 followers on Monday, 405 on Thursday",
+        "paragraphs": [
+          "Picture the fictional account of a small bookshop. On Monday, its profile shows 412 followers. On Thursday, it shows 405. In between, the manager opened the list of suspected spam followers and removed four; two customers unfollowed; and an account that followed hundreds of profiles through an automated service is no longer in the list. The count only says “−7”.",
+          "No tool can rebuild that detail from the total alone. To know who left, you would have needed a copy of the followers list on Monday to compare with Thursday’s. The names in this example do not exist; no real data is used."
+        ]
+      },
+      {
+        "heading": "What UnfollowTracker’s numbers measure",
+        "paragraphs": [
+          "UnfollowTracker reads your following and followers lists page by page from the signed-in Instagram tab, then compares account IDs. The numbers in the panel, followers, following and accounts that do not follow you back, are calculated from the accounts actually received in those lists during the last complete scan. They are not copies of your profile count.",
+          "A small gap between the panel and your profile therefore does not necessarily mean either one is wrong: they come from different reads and may not date from the same moment. If Instagram signals that it is hiding part of a list, or the list stops advancing, the scan stops and the incomplete result is not saved: the last complete result stays on screen with its date.",
+          "The scan provides no history: it does not know who followed you last week. It does not measure your followers’ activity or detect spam accounts either. It answers one precise question: among the accounts you follow now, which ones do not follow you back?"
+        ],
+        "sources": [4, 5]
+      },
+      {
+        "heading": "What to do when your count drops",
+        "paragraphs": [
+          "These steps help you understand the situation without jumping to conclusions. None of them requires sharing your password."
+        ],
+        "steps": [
+          "Write down the number and the date, and do not react to a single day’s change.",
+          "Check whether you, or someone who manages the account, recently removed followers or cleared suspected spam followers.",
+          "If you want to track departures in the future, keep regular copies of your lists, for example with Instagram’s official data download, and compare two dated copies.",
+          "To see who doesn’t follow you back today, start a manual scan while keeping the signed-in Instagram tab open, then check the date of the last complete scan.",
+          "Before unfollowing an account, open its profile: a one-way follow does not require any action."
+        ]
+      },
+      {
+        "heading": "Limits to keep in mind",
+        "paragraphs": [
+          "The official sources we consulted describe mechanisms, not figures: they do not say how many follows are removed or how often. Be wary of any service that promises to explain every lost follower or to “recover” followers: it has no access to more information than Instagram provides.",
+          "Also avoid apps that ask for your password to “analyze” your audience. Instagram’s 2018 announcement targeted exactly the third-party apps used to grow an audience, and said accounts that keep using them may see their Instagram experience impacted."
+        ],
+        "sources": [1]
+      }
+    ],
+    "related": [
+      {
+        "label": "Who does not follow you back: choose the right method",
+        "route": "guides/non-followers/"
+      },
+      {
+        "label": "Why Instagram counts do not tell you how many accounts do not follow back",
+        "route": "blog/instagram-counts-vs-non-reciprocal-accounts/"
+      },
+      {
+        "label": "Instagram ghost followers: what can you actually check?",
+        "route": "blog/instagram-ghost-followers-meaning/"
+      },
+      {
+        "label": "Unfollow or remove a follower: what’s the difference?",
+        "route": "blog/instagram-unfollow-vs-remove-follower/"
+      }
+    ]
+  }
+}
