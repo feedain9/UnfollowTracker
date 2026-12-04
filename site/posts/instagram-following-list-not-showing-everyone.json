@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "slug": "instagram-following-list-not-showing-everyone",
+  "intent": "comprendre pourquoi sa propre liste d’abonnés ou d’abonnements Instagram ne s’affiche pas en entier ou ne charge pas, distinguer chargement bloqué, session expirée et liste partiellement masquée par Instagram, et savoir comment le scan traite une liste incomplète",
+  "status": "published",
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04",
+  "sources": [
+    {
+      "url": "https://help.instagram.com/572730176521116",
+      "title": "Pages d’aide Instagram — Pourquoi le nombre de mentions J’aime, d’abonnements ou de commentaires change (activité non authentique supprimée, comptes désactivés retirés)",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "url": "https://help.instagram.com/728869160569983",
+      "title": "Pages d’aide Instagram — Désactiver temporairement votre profil Instagram",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/feedain9/UnfollowTracker/5340e2ac2befef07998eb9a600615258b6d2de18/src/scripts/content.js",
+      "title": "UnfollowTracker — lecture page par page des listes, arrêt si Instagram masque une partie d’une liste ou cesse d’avancer",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/feedain9/UnfollowTracker/5340e2ac2befef07998eb9a600615258b6d2de18/src/scripts/background.js",
+      "title": "UnfollowTracker — seuls les scans complets sont enregistrés ; interruption de l’onglet Instagram",
+      "checkedAt": "2026-12-04"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/feedain9/UnfollowTracker/5340e2ac2befef07998eb9a600615258b6d2de18/src/scripts/i18n.js",
+      "title": "UnfollowTracker — messages d’erreur affichés dans le panneau (session expirée, liste incomplète)",
+      "checkedAt": "2026-12-04"
+    }
+  ],
+  "fr": {
+    "title": "Pourquoi Instagram n’affiche pas tous les followers ?",
+    "description": "Liste d’abonnés ou d’abonnements Instagram incomplète ou qui ne charge pas : causes documentées, session à vérifier, exemple fictif et limites du scan.",
+    "lead": "Si Instagram n’affiche pas tous vos followers ou tous vos abonnements, trois situations différentes se cachent souvent derrière le même symptôme : une liste qui ne finit pas de charger, une session Instagram qui a expiré, ou une liste dont Instagram ne fournit qu’une partie. S’y ajoutent des écarts normaux : le compteur du profil et la liste ne sont pas la même donnée, et Instagram retire régulièrement des comptes désactivés et des abonnements non authentiques. Voici comment reconnaître chaque cas, que faire, et pourquoi UnfollowTracker préfère s’arrêter plutôt que d’enregistrer une liste incomplète.",
+    "sections": [
+      {
+        "heading": "Trois situations à ne pas confondre",
+        "paragraphs": [
+          "Avant de chercher une explication, regardez ce que vous voyez réellement. Le diagnostic n’est pas le même selon que la liste reste vide, qu’elle s’arrête en cours de défilement ou qu’elle s’affiche entièrement avec un total différent de celui du profil."
+        ],
+        "bullets": [
+          "La liste ne charge pas ou tourne sans fin : souvent un problème de connexion ou de page, à vérifier en rechargeant Instagram hors de tout scan.",
+          "La liste s’arrête et Instagram vous demande de vous reconnecter ou de confirmer votre identité : la session a expiré ou une vérification est en attente.",
+          "La liste s’affiche mais il manque des comptes, ou elle s’arrête toujours au même endroit : Instagram peut ne fournir qu’une partie de la liste, ou certains comptes ne sont plus visibles.",
+          "La liste est complète mais son total diffère du compteur : ce n’est pas forcément une erreur, voir la section suivante."
+        ]
+      },
+      {
+        "heading": "Le compteur et la liste ne racontent pas la même chose",
+        "paragraphs": [
+          "Le chiffre affiché sur votre profil est un total calculé par Instagram. La liste est l’ensemble des comptes qu’Instagram vous montre au moment où vous la parcourez. Les deux peuvent diverger un moment sans que des comptes aient « disparu » de votre côté.",
+          "L’aide officielle d’Instagram indique que l’activité non authentique, comme les suivis automatiques générés par des applications tierces, est supprimée lorsque ces comptes sont découverts. Elle précise aussi qu’Instagram supprime régulièrement les comptes désactivés et que le nombre total de vos followers et de vos abonnements peut donc changer, même sur une courte période."
+        ],
+        "sources": [1]
+      },
+      {
+        "heading": "Pourquoi un compte précis peut manquer",
+        "paragraphs": [
+          "Vous cherchez une personne que vous êtes sûr de suivre, et elle n’apparaît pas ? Plusieurs explications ordinaires existent avant de conclure à un bug.",
+          "Un profil temporairement désactivé est masqué : l’aide d’Instagram explique que les photos, commentaires et mentions J’aime d’un profil désactivé restent masqués jusqu’à ce que la personne se reconnecte. Instagram ne détaille pas publiquement l’effet exact d’une désactivation sur votre liste ; ne déduisez donc rien de définitif d’une absence ponctuelle. La personne a aussi pu changer de nom de profil : une recherche sur l’ancien pseudonyme ne la retrouvera pas. Enfin, elle a pu se désabonner, retirer votre abonnement, ou vous l’avez vous-même supprimée de vos abonnés."
+        ],
+        "sources": [1, 2]
+      },
+      {
+        "heading": "Liste qui ne charge pas ou session expirée : que vérifier",
+        "paragraphs": [
+          "Ces contrôles se font directement sur Instagram, dans votre navigateur. Aucun ne demande de communiquer votre mot de passe à un service tiers."
+        ],
+        "steps": [
+          "Rechargez l’onglet Instagram quand aucun scan n’est en cours, puis rouvrez votre profil.",
+          "Vérifiez que vous êtes bien connecté au compte attendu, en haut de la page ou dans le menu du profil.",
+          "Si Instagram affiche une demande de connexion ou de vérification, terminez-la sur Instagram avant toute autre action.",
+          "Ouvrez la liste depuis votre propre profil et faites défiler calmement ; évitez d’ouvrir la même liste dans plusieurs onglets en même temps.",
+          "Si la liste s’arrête toujours au même endroit, réessayez plus tard plutôt que de multiplier les rechargements."
+        ]
+      },
+      {
+        "heading": "Ce que fait UnfollowTracker quand une liste est incomplète",
+        "paragraphs": [
+          "UnfollowTracker lit vos abonnements puis vos abonnés page par page, depuis l’onglet Instagram connecté. À chaque page, il contrôle la réponse. Si Instagram signale qu’il limite ou masque une partie de la liste, si la page suivante annoncée manque, si la lecture n’avance plus ou si le nombre maximal de pages prévu est atteint, le scan s’arrête.",
+          "Dans ce cas, aucun résultat partiel n’est enregistré. En français, le panneau affiche : « Instagram n’a pas fourni une liste complète et valide. Aucun résultat partiel n’a été enregistré. Réessayez plus tard. » Si la session a expiré, le message invite au contraire à vous reconnecter sur Instagram avant de relancer. Seuls les scans complets sont sauvegardés : le dernier résultat complet reste affiché, avec sa date.",
+          "Ce choix évite un piège : une liste d’abonnés tronquée ferait apparaître à tort des comptes qui vous suivent parmi ceux qui ne vous suivent pas en retour. L’extension ne reconstitue pas les comptes qu’Instagram ne fournit pas et ne cherche pas à contourner une limite."
+        ],
+        "sources": [3, 4, 5]
+      },
+      {
+        "heading": "Un exemple fictif",
+        "paragraphs": [
+          "Imaginons Léa, compte fictif. Son profil affiche 1 204 abonnements. En faisant défiler la liste, elle ne retrouve pas un ancien collègue, et la liste semble s’arrêter avant la fin. Elle lance un scan ; le panneau indique qu’Instagram n’a pas fourni une liste complète. Son résultat de la semaine précédente reste affiché, daté.",
+          "Elle vérifie sa session, qui est valide, et réessaie le lendemain : le scan aboutit cette fois. Le collègue n’apparaît toujours pas dans ses abonnements ; elle cherche son nom complet plutôt que l’ancien pseudonyme et retrouve son nouveau nom de profil. Rien dans cet exemple ne provient d’un vrai compte."
+        ]
+      },
+      {
+        "heading": "Les limites à connaître",
+        "paragraphs": [
+          "Instagram ne documente pas publiquement à quel moment ni pour quelle raison il fournit une liste partielle. Personne ne peut donc vous promettre un délai précis avant qu’une liste redevienne complète, ni garantir qu’un nouvel essai réussira.",
+          "UnfollowTracker compare vos listes actuelles ; il ne conserve pas d’historique des désabonnements et ne dit pas qui a désactivé son profil. Il n’utilise que les informations qu’Instagram fournit à votre session. Pour un dépannage plus large du scan (limitation de requêtes, onglet rechargé, extension à reconnecter), suivez le guide de dépannage."
+        ]
+      }
+    ],
+    "related": [
+      {
+        "label": "Dépanner un scan Instagram bloqué ou interrompu",
+        "route": "guides/scan-troubleshooting/"
+      },
+      {
+        "label": "Pourquoi mon nombre d’abonnés baisse sur Instagram ?",
+        "route": "blog/instagram-follower-count-wrong/"
+      },
+      {
+        "label": "Dernier scan complet : pourquoi la date reste ancienne",
+        "route": "blog/last-complete-instagram-scan-date/"
+      }
+    ]
+  },
+  "en": {
+    "title": "Instagram following list not showing everyone: what to check",
+    "description": "Instagram followers or following list not loading or not showing everyone: documented causes, session checks, a fictional example and scan limits.",
+    "lead": "When your Instagram following or followers list is not showing everyone, three different situations often look the same: a list that never finishes loading, an Instagram session that has expired, or a list that Instagram only partly provides. On top of that come normal gaps: the profile count and the list are not the same data, and Instagram regularly removes disabled accounts and inauthentic follows. Here is how to recognize each case, what to do, and why UnfollowTracker stops rather than saving an incomplete list.",
+    "sections": [
+      {
+        "heading": "Three situations not to confuse",
+        "paragraphs": [
+          "Before looking for an explanation, check what you actually see. The diagnosis differs depending on whether the list stays empty, stops while you scroll, or shows fully with a total that differs from the profile."
+        ],
+        "bullets": [
+          "The list is not loading or keeps spinning: often a connection or page issue, worth checking by reloading Instagram when no scan is running.",
+          "The list stops and Instagram asks you to sign in again or confirm your identity: the session has expired or a verification is pending.",
+          "The list shows but accounts are missing, or it always stops at the same point: Instagram may only be providing part of the list, or some accounts are no longer visible.",
+          "The list is complete but its total differs from the count: not necessarily an error, see the next section."
+        ]
+      },
+      {
+        "heading": "The count and the list tell different stories",
+        "paragraphs": [
+          "The number on your profile is a total calculated by Instagram. The list is the set of accounts Instagram shows you at the moment you browse it. The two can differ for a while without any account having “disappeared” on your side.",
+          "Instagram’s official help says that inauthentic activity, such as automatic follows generated by third-party apps, is removed when those accounts are discovered. It also says Instagram routinely removes disabled accounts, so the total number of your followers and of the accounts you follow may change, even within a short time."
+        ],
+        "sources": [1]
+      },
+      {
+        "heading": "Why a specific account can be missing",
+        "paragraphs": [
+          "You are looking for someone you are sure you follow, and they do not appear? Several ordinary explanations exist before concluding it is a bug.",
+          "A temporarily deactivated profile is hidden: Instagram’s help explains that the photos, comments and likes of a deactivated profile stay hidden until the person logs back in. Instagram does not publicly detail the exact effect of deactivation on your list, so do not draw firm conclusions from a one-off absence. The person may also have changed their username: searching for the old one will not find them. Finally, they may have unfollowed you or removed your follow, or you removed them from your followers yourself."
+        ],
+        "sources": [1, 2]
+      },
+      {
+        "heading": "List not loading or session expired: what to check",
+        "paragraphs": [
+          "These checks happen directly on Instagram, in your browser. None of them requires giving your password to a third-party service."
+        ],
+        "steps": [
+          "Reload the Instagram tab when no scan is running, then open your profile again.",
+          "Check that you are signed in to the expected account, at the top of the page or in the profile menu.",
+          "If Instagram shows a sign-in or verification request, complete it on Instagram before doing anything else.",
+          "Open the list from your own profile and scroll steadily; avoid opening the same list in several tabs at once.",
+          "If the list always stops at the same point, try again later rather than reloading over and over."
+        ]
+      },
+      {
+        "heading": "What UnfollowTracker does when a list is incomplete",
+        "paragraphs": [
+          "UnfollowTracker reads your following list, then your followers list, page by page from the signed-in Instagram tab. It checks the response for every page. If Instagram signals that it is limiting or hiding part of the list, if an announced next page is missing, if reading stops advancing or if the planned page limit is reached, the scan stops.",
+          "In that case, no partial result is saved. The panel explains that Instagram returned an incomplete list or stopped advancing through it, and that you should try again later. If the session has expired, the message instead asks you to sign in on Instagram and complete any verification before trying again. Only complete scans are saved: the last complete result stays on screen with its date.",
+          "This avoids a trap: a truncated followers list would wrongly show accounts that do follow you among the ones that do not follow you back. The extension does not rebuild accounts Instagram does not provide and does not try to get around a limit."
+        ],
+        "sources": [3, 4, 5]
+      },
+      {
+        "heading": "A fictional example",
+        "paragraphs": [
+          "Picture Lea, a fictional account. Her profile shows 1,204 following. Scrolling through the list, she cannot find a former colleague, and the list seems to stop before the end. She starts a scan; the panel says Instagram did not provide a complete list. Her result from the previous week stays on screen, with its date.",
+          "She checks her session, which is valid, and tries again the next day: this time the scan completes. The colleague still does not appear in her following list; she searches for his full name instead of his old username and finds his new one. Nothing in this example comes from a real account."
+        ]
+      },
+      {
+        "heading": "Limits to keep in mind",
+        "paragraphs": [
+          "Instagram does not publicly document when or why it provides a partial list. Nobody can therefore promise you a specific delay before a list becomes complete again, or guarantee that another attempt will succeed.",
+          "UnfollowTracker compares your current lists; it keeps no history of unfollows and does not tell you who deactivated their profile. It only uses the information Instagram provides to your session. For broader scan troubleshooting (request limits, a reloaded tab, an extension to reconnect), follow the troubleshooting guide."
+        ]
+      }
+    ],
+    "related": [
+      {
+        "label": "Troubleshoot a stuck or interrupted Instagram scan",
+        "route": "guides/scan-troubleshooting/"
+      },
+      {
+        "label": "Why is my Instagram follower count wrong?",
+        "route": "blog/instagram-follower-count-wrong/"
+      },
+      {
+        "label": "Last complete scan: why the date stays old",
+        "route": "blog/last-complete-instagram-scan-date/"
+      }
+    ]
+  }
+}
