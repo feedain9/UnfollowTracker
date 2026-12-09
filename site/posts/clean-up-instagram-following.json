@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "slug": "clean-up-instagram-following",
+  "intent": "faire le tri dans ses propres abonnements Instagram avec une méthode manuelle : fixer ses critères, examiner les comptes un par un, choisir entre garder, mettre en sourdine ou se désabonner, sans automatisation ni désabonnement en masse",
+  "status": "published",
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "sources": [
+    {
+      "url": "https://www.facebook.com/help/instagram/286340048138725/",
+      "title": "Instagram Help Center — Unfollow someone on Instagram (Computer Help)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "url": "https://www.facebook.com/help/instagram/408167069251249/",
+      "title": "Instagram Help Center — How many accounts you can follow on Instagram (limite de 7 500, contre le spam)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "url": "https://x.com/instagram/status/1225479451183439872",
+      "title": "Instagram — annonce officielle de la gestion de la liste Following (comptes les plus vus, interactions les moins fréquentes), 6 février 2020 (consultée via l’intégration officielle X)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "url": "https://mydigitalworld.fb.com/ssa/lesson/options-for-controlling-your-experience-on-instagram-facebook-messenger-and-whatsapp/",
+      "title": "Meta — My Digital World, Options for Controlling Your Experience, section Mute",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "url": "https://about.instagram.com/blog/announcements/favorites-and-following",
+      "title": "Instagram — Control your Instagram Feed with Favorites and Following, 23 mars 2022",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/feedain9/UnfollowTracker/fdbb1e22e0e26e2a61e300f0aa0a02af445c509b/src/scripts/popup.js",
+      "title": "UnfollowTracker — recherche, affichage par tranches de 50, confirmation d’un seul compte et contenu de l’export JSON",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/feedain9/UnfollowTracker/fdbb1e22e0e26e2a61e300f0aa0a02af445c509b/src/scripts/background.js",
+      "title": "UnfollowTracker — mise à jour du résultat enregistré après un désabonnement confirmé par Instagram",
+      "checkedAt": "2026-12-09"
+    }
+  ],
+  "fr": {
+    "title": "Faire le tri dans ses abonnements Instagram : la méthode compte par compte",
+    "description": "Faire le tri dans ses abonnements Instagram : critères, catégories d’Instagram, sourdine ou désabonnement, exemple fictif et limites, sans outil de masse.",
+    "lead": "Pour faire le tri dans vos abonnements Instagram, fixez d’abord deux ou trois critères, puis examinez vos comptes par petits lots et prenez une décision pour chacun : le garder, le mettre en sourdine ou vous désabonner depuis son profil. Il n’existe pas de bouton officiel pour nettoyer toute la liste d’un coup, et un outil qui le promet agit à votre place sur votre compte. La méthode ci-dessous reste manuelle, prend quelques sessions et vous laisse le dernier mot sur chaque profil.",
+    "sections": [
+      {
+        "heading": "1. Choisir vos critères avant d’ouvrir la liste",
+        "paragraphs": [
+          "Un tri sans critère tourne vite à l’hésitation compte par compte. Écrivez avant de commencer ce que vous voulez retrouver dans votre fil et ce qui ne vous intéresse plus. Quelques questions simples suffisent :"
+        ],
+        "bullets": [
+          "Est-ce que je reconnais encore ce compte et sais pourquoi je l’ai suivi ?",
+          "Ses publications m’intéressent-elles toujours, ou est-ce que je les fais défiler sans les regarder ?",
+          "Ai-je besoin de le suivre pour un usage précis : un proche, un commerce local, une veille professionnelle ?",
+          "Le fait qu’il ne me suive pas en retour compte-t-il vraiment pour moi ? Pour une marque, un média ou une personnalité, c’est la situation normale."
+        ]
+      },
+      {
+        "heading": "2. Commencer par les catégories proposées par Instagram",
+        "paragraphs": [
+          "Le 6 février 2020, Instagram a annoncé qu’en touchant « Abonnements » sur votre profil, vous pouvez voir les comptes qui apparaissent le plus dans votre fil et ceux avec lesquels vous interagissez le moins, puis gérer votre liste à partir de là. Le même jour, Instagram a précisé que l’on peut aussi trier ses abonnements du plus ancien au plus récent.",
+          "Ces deux catégories sont un bon point de départ : la catégorie des comptes avec peu d’interactions rassemble souvent ceux que vous ne regardez plus, et l’ordre du plus ancien fait remonter des abonnements que vous avez peut-être oubliés. L’annonce date de 2020 et l’interface évolue : si vous ne voyez pas ces catégories, notamment sur ordinateur, parcourez simplement la liste par ordre de tri disponible."
+        ],
+        "sources": [3]
+      },
+      {
+        "heading": "3. Décider pour chaque compte : garder, mettre en sourdine ou se désabonner",
+        "paragraphs": [
+          "Se désabonner n’est pas la seule option. Si vous tenez à garder le lien avec quelqu’un sans voir toutes ses publications, la sourdine suffit. Meta explique qu’elle masque les publications et les stories du compte choisi dans votre fil, que vous pouvez la retirer quand vous le souhaitez et que le compte concerné n’est pas averti.",
+          "À l’inverse, pour être sûr de voir certains comptes, Instagram propose les Favoris : selon l’annonce du 23 mars 2022, vous pouvez ajouter jusqu’à 50 comptes à cette liste et la modifier à tout moment, sans que les personnes soient prévenues lorsqu’elles sont ajoutées ou retirées.",
+          "Quand vous décidez de vous désabonner, l’aide officielle d’Instagram décrit la marche à suivre sur ordinateur : ouvrez le profil, cliquez en haut sur le bouton qui indique que vous suivez déjà le compte (« Following » dans l’aide en anglais), puis confirmez avec « Ne plus suivre »."
+        ],
+        "sources": [4, 5, 1],
+        "steps": [
+          "Ouvrez le profil du compte à examiner.",
+          "Regardez ses dernières publications et vérifiez le pseudonyme.",
+          "Choisissez : garder, mettre en sourdine, ajouter aux Favoris ou ne plus suivre.",
+          "Si vous retirez le compte, confirmez sur Instagram et passez au suivant."
+        ]
+      },
+      {
+        "heading": "4. Utiliser la liste des comptes qui ne vous suivent pas en retour",
+        "paragraphs": [
+          "Beaucoup de personnes commencent leur tri par les comptes qui ne les suivent pas en retour. C’est ce que fait UnfollowTracker : depuis l’onglet Instagram connecté, sur ordinateur, il compare vos abonnements et vos abonnés actuels et affiche les comptes non réciproques. Vous pouvez rechercher un nom ou un pseudo, afficher la suite par tranches de 50, et ouvrir chaque profil dans un nouvel onglet avant de décider.",
+          "Le bouton « Ne plus suivre » ouvre une confirmation pour un seul compte : « Cette action modifie vos abonnements Instagram. Seul ce compte sera retiré. » Vous pouvez choisir « Annuler ». Une fois le désabonnement confirmé par Instagram, le compte disparaît du résultat enregistré ; la date du dernier scan complet ne change pas. Il n’y a pas de sélection multiple ni de désabonnement en masse.",
+          "Pour trier en plusieurs fois, le bouton « Exporter » produit un fichier JSON avec le pseudonyme, le nom et le lien de chaque profil non réciproque. Vous pouvez y noter vos décisions dans un éditeur de texte ou un tableur, sans relancer de scan à chaque session."
+        ],
+        "sources": [6, 7]
+      },
+      {
+        "heading": "Un exemple fictif",
+        "paragraphs": [
+          "Nora, compte fictif, suit 640 comptes. Elle décide de deux critères : garder ce qui l’inspire pour son travail de céramiste et ses proches, retirer les comptes qu’elle ne reconnaît plus. Elle lance un scan : 85 comptes ne la suivent pas en retour.",
+          "Première session : elle met de côté une trentaine de musées, médias et artistes connus, qui ne la suivront jamais en retour et qu’elle veut garder. Deuxième session : elle ouvre une vingtaine de profils, se désabonne de 14 comptes qu’elle ne reconnaît plus et met en sourdine trois anciens collègues qu’elle préfère ne pas retirer. Elle garde le reste pour la semaine suivante, en notant ses choix dans l’export. Rien dans cet exemple ne provient d’un vrai compte."
+        ]
+      },
+      {
+        "heading": "« Rapidement » : pourquoi ne pas tout retirer d’un coup",
+        "paragraphs": [
+          "Les recherches parlent souvent de nettoyer ses abonnements vite. Le plus rapide reste de bien choisir quoi examiner, pas d’automatiser les clics. Instagram lutte contre le spam par des limites : son aide indique par exemple que personne ne peut suivre plus de 7 500 comptes, pour réduire le spam. Instagram ne publie pas de quota officiel de désabonnements par heure ou par jour ; méfiez-vous des chiffres présentés comme sûrs.",
+          "Si Instagram affiche une restriction ou une demande de vérification, arrêtez-vous et suivez ses consignes. Les applications qui promettent un nettoyage en un clic peuvent demander votre mot de passe ou agir automatiquement sur votre compte : ce n’est pas le cas d’UnfollowTracker, qui utilise votre session existante et vous fait confirmer chaque désabonnement."
+        ],
+        "sources": [2]
+      },
+      {
+        "heading": "Les limites à connaître",
+        "paragraphs": [
+          "Un compte non réciproque n’est pas forcément un compte à retirer, et l’absence de suivi en retour ne dit rien de l’activité du compte ni de vos interactions. UnfollowTracker ne mesure pas l’engagement, ne sait pas quels comptes vous regardez le plus et ne conserve pas d’historique des désabonnements : il compare deux listes au moment du scan.",
+          "Le tri par interactions vient d’Instagram, qui ne détaille pas publiquement son calcul. Enfin, un désabonnement est réel : si vous changez d’avis, il faudra suivre à nouveau le compte, et un compte privé devra accepter votre nouvelle demande."
+        ]
+      }
+    ],
+    "related": [
+      {
+        "label": "Voir qui ne vous suit pas en retour sur Instagram",
+        "route": "guides/non-followers/"
+      },
+      {
+        "label": "Confirmer un désabonnement individuel dans UnfollowTracker",
+        "route": "blog/confirm-individual-instagram-unfollow/"
+      },
+      {
+        "label": "Sourdine : pourquoi le compte reste dans vos résultats",
+        "route": "blog/instagram-mute-non-reciprocal-results/"
+      }
+    ]
+  },
+  "en": {
+    "title": "How to clean up your Instagram following list, one account at a time",
+    "description": "How to clean up your Instagram following list: criteria, Instagram’s own categories, mute or unfollow, a fictional example and limits, without bulk tools.",
+    "lead": "To clean up your Instagram following list, set two or three criteria first, then review the accounts you follow in small batches and decide for each one: keep it, mute it, or unfollow from its profile. There is no official button to clean out the whole list at once, and a tool that promises one acts on your account for you. The method below stays manual, takes a few sessions and leaves the final call on every profile to you.",
+    "sections": [
+      {
+        "heading": "1. Choose your criteria before opening the list",
+        "paragraphs": [
+          "Cleaning up without criteria quickly turns into hesitating over every account. Before you start, write down what you want to see in your feed and what no longer interests you. A few simple questions are enough:"
+        ],
+        "bullets": [
+          "Do I still recognize this account and know why I followed it?",
+          "Do its posts still interest me, or do I scroll past them without looking?",
+          "Do I need to follow it for a specific reason: family, a local business, professional news?",
+          "Does it really matter to me that it doesn’t follow me back? For a brand, a publication or a public figure, that is the normal situation."
+        ]
+      },
+      {
+        "heading": "2. Start with the categories Instagram provides",
+        "paragraphs": [
+          "On February 6, 2020, Instagram announced that by tapping “Following” on your profile you can see which accounts show up in your feed the most and who you interact with the least, then manage your list from there. The same day, Instagram added that you can also sort the accounts you follow from earliest to latest followed.",
+          "These two views are a good starting point: the least-interacted category often gathers accounts you no longer look at, and the earliest-first order brings up follows you may have forgotten. The announcement is from 2020 and the interface changes: if you don’t see these categories, especially on a computer, simply go through the list in whichever sort order is available."
+        ],
+        "sources": [3]
+      },
+      {
+        "heading": "3. Decide for each account: keep, mute or unfollow",
+        "paragraphs": [
+          "Unfollowing is not the only option. If you want to stay connected with someone without seeing all their posts, muting is enough. Meta explains that mute hides the selected account’s posts in Feed and Stories, that you can unmute whenever you are ready, and that the muted account is not notified.",
+          "The other way around, to make sure you see certain accounts, Instagram offers Favorites: according to its March 23, 2022 announcement, you can add up to 50 accounts to that list and change it at any time, and people are not notified when they are added or removed.",
+          "When you decide to unfollow, Instagram’s official help describes the steps on a computer: go to the profile, click “Following” at the top, then click “Unfollow” to confirm."
+        ],
+        "sources": [4, 5, 1],
+        "steps": [
+          "Open the profile of the account you are reviewing.",
+          "Look at its latest posts and check the username.",
+          "Choose: keep, mute, add to Favorites or unfollow.",
+          "If you remove the account, confirm on Instagram and move on to the next one."
+        ]
+      },
+      {
+        "heading": "4. Use the list of accounts that don’t follow you back",
+        "paragraphs": [
+          "Many people start their cleanup with the accounts that don’t follow them back. That is what UnfollowTracker does: from the signed-in Instagram tab on a computer, it compares your current following and followers lists and shows the non-reciprocal accounts. You can search for a name or username, show more results 50 at a time, and open each profile in a new tab before deciding.",
+          "The “Unfollow” button opens a confirmation for a single account: “This changes your Instagram following. Only this account will be unfollowed.” You can choose “Cancel”. Once Instagram confirms the unfollow, the account is removed from the saved result; the date of the last complete scan does not change. There is no multi-select and no bulk unfollow.",
+          "To spread the cleanup over several sessions, the “Export” button creates a JSON file with the username, name and profile link of each non-reciprocal account. You can note your decisions in a text editor or a spreadsheet without running a new scan every time."
+        ],
+        "sources": [6, 7]
+      },
+      {
+        "heading": "A fictional example",
+        "paragraphs": [
+          "Nora, a fictional account, follows 640 accounts. She sets two criteria: keep what inspires her work as a ceramicist and her close contacts, remove accounts she no longer recognizes. She runs a scan: 85 accounts don’t follow her back.",
+          "First session: she sets aside about thirty museums, publications and well-known artists that will never follow her back and that she wants to keep. Second session: she opens about twenty profiles, unfollows 14 accounts she no longer recognizes and mutes three former colleagues she would rather not remove. She leaves the rest for the following week, noting her choices in the export. Nothing in this example comes from a real account."
+        ]
+      },
+      {
+        "heading": "“Fast”: why not remove everything at once",
+        "paragraphs": [
+          "Searches often ask how to clean up an Instagram following list fast. The fastest approach is choosing well what to review, not automating clicks. Instagram uses limits against spam: its help says, for example, that nobody can follow more than 7,500 people, to help reduce spam. Instagram does not publish an official per-hour or per-day unfollow quota, so be wary of numbers presented as safe.",
+          "If Instagram shows a restriction or a verification request, stop and follow its instructions. Apps that promise a one-click cleanup may ask for your password or act automatically on your account: UnfollowTracker does neither, since it uses your existing session and asks you to confirm each unfollow."
+        ],
+        "sources": [2]
+      },
+      {
+        "heading": "Limits to keep in mind",
+        "paragraphs": [
+          "A non-reciprocal account is not necessarily one to remove, and not following back says nothing about the account’s activity or your interactions. UnfollowTracker does not measure engagement, does not know which accounts you look at most and keeps no history of unfollows: it compares two lists at the time of the scan.",
+          "The interaction-based view comes from Instagram, which does not publicly detail how it is calculated. Finally, an unfollow is real: if you change your mind, you will have to follow the account again, and a private account will have to accept your new request."
+        ]
+      }
+    ],
+    "related": [
+      {
+        "label": "See who doesn’t follow you back on Instagram",
+        "route": "guides/non-followers/"
+      },
+      {
+        "label": "Confirm an individual unfollow in UnfollowTracker",
+        "route": "blog/confirm-individual-instagram-unfollow/"
+      },
+      {
+        "label": "Muting: why an account stays in your results",
+        "route": "blog/instagram-mute-non-reciprocal-results/"
+      }
+    ]
+  }
+}
