@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "slug": "instagram-follow-back-meaning",
+  "intent": "comprendre ce que signifie le bouton « Suivre en retour » sur Instagram, ce qu’il fait sur un compte public ou privé, pourquoi il peut rester en attente et s’il faut suivre en retour",
+  "status": "published",
+  "publishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11",
+  "sources": [
+    {
+      "url": "https://help.instagram.com/517073653436611",
+      "title": "Instagram Help Center — Differences between public and private accounts on Instagram",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "url": "https://help.instagram.com/207917546007234",
+      "title": "Instagram Help Center — Approve or deny a follower request on Instagram (Computer Help)",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "url": "https://help.instagram.com/1765287610702547/?cms_platform=android-app",
+      "title": "Instagram Help Center — How to auto-confirm follow requests on Instagram (Android App Help, versions anglaise et française)",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "url": "https://help.instagram.com/286340048138725",
+      "title": "Instagram Help Center — Unfollow someone on Instagram (Computer Help)",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "url": "https://help.instagram.com/413012278753813",
+      "title": "Instagram Help Center — Remove a follower on Instagram (Computer Help)",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "url": "https://help.instagram.com/505299634436870",
+      "title": "Instagram Help Center — Only see posts and reels from people you follow on Instagram",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/feedain9/UnfollowTracker/7f4d38b283f9de5515bdbd74755ef84dc9a67219/src/scripts/content.js",
+      "title": "UnfollowTracker — lecture des abonnements puis des abonnés, et sélection des comptes suivis absents des abonnés",
+      "checkedAt": "2026-12-11"
+    }
+  ],
+  "fr": {
+    "title": "Suivre en retour sur Instagram : signification du bouton",
+    "description": "« Suivre en retour » sur Instagram : ce que le bouton signifie, pourquoi il reste en attente sur un compte privé, et s’il faut suivre en retour.",
+    "lead": "Sur Instagram, « Suivre en retour » veut dire que ce compte vous suit déjà et que vous ne le suivez pas encore. Le bouton remplace « Suivre » sur son profil ou dans vos notifications : un clic vous abonne à lui, ce qui rend l’abonnement réciproque. Si ce compte est privé, votre clic envoie une demande qui reste en attente jusqu’à ce que la personne l’accepte. Rien ne vous oblige à suivre en retour : c’est un choix, pas une règle.",
+    "sections": [
+      {
+        "heading": "Ce que le bouton « Suivre en retour » signifie",
+        "paragraphs": [
+          "Un abonnement Instagram fonctionne dans un seul sens. Quand une personne vous suit, elle entre dans vos abonnés (followers) ; vous n’apparaissez pas pour autant dans ses abonnés. Le libellé « Suivre en retour » (« Follow back » en anglais) signale simplement cette situation : la relation existe de son côté, pas du vôtre.",
+          "Le bouton ne lance rien de spécial. Il produit le même effet que « Suivre » : vous ajoutez ce compte à vos abonnements et ses publications peuvent apparaître dans votre fil. Instagram décrit le fil « Abonnements » comme la vue qui montre les publications des comptes que vous suivez, des plus récentes aux plus anciennes. Une fois que vous suivez ce compte, le bouton affiche à nouveau votre état d’abonnement habituel.",
+          "Le libellé dépend de l’interface du moment : selon l’appareil, la version de l’application ou l’endroit où vous le voyez, Instagram peut afficher simplement « Suivre ». Pour savoir si un compte vous suit vraiment, cherchez son nom dans votre propre liste d’abonnés depuis votre profil."
+        ],
+        "sources": [6]
+      },
+      {
+        "heading": "Sur un compte public ou privé, le résultat diffère",
+        "paragraphs": [
+          "D’après l’aide d’Instagram, n’importe qui peut suivre un compte public, alors qu’un compte privé ne peut être suivi que par les personnes qu’il approuve. Le même clic sur « Suivre en retour » a donc deux issues possibles :"
+        ],
+        "bullets": [
+          "Compte public : vous le suivez tout de suite. L’abonnement est réciproque dès ce moment.",
+          "Compte privé : vous envoyez une demande de suivi. Tant que la personne ne l’a pas confirmée, vous ne faites pas partie de ses abonnés et vous ne voyez pas ses photos ni ses vidéos.",
+          "Votre propre compte privé ne change rien à ce sens-là : c’est le statut du compte que vous voulez suivre qui compte. Le vôtre détermine seulement qui peut vous suivre."
+        ],
+        "sources": [1, 2]
+      },
+      {
+        "heading": "« Suivre en retour » en attente : pourquoi cela arrive",
+        "paragraphs": [
+          "Si votre demande reste en attente après un clic sur « Suivre en retour », le compte est très probablement privé. L’aide Instagram précise qu’un compte privé reçoit les demandes dans « Notifications », puis « Demandes de suivi », où son propriétaire choisit « Confirmer » ou « Supprimer ». Il peut aussi ne rien faire : la demande reste alors en attente.",
+          "Instagram propose aux comptes privés une confirmation automatique, dans l’application, pour les demandes des personnes qu’ils suivent déjà. Dans l’aide en français, l’option apparaît sous « Suivre et inviter des ami(e)s ». Si la personne qui vous suit l’a activée, votre demande en retour peut être acceptée sans attente ; sinon, elle doit la confirmer elle-même. L’aide indique une exception : après avoir retiré quelqu’un de ses abonnés, un compte ne confirme plus automatiquement une nouvelle demande de cette personne.",
+          "Il n’existe pas de délai officiel au-delà duquel une demande expire. Rien ne prouve non plus qu’une demande restée sans réponse a été vue ou ignorée. Un refus n’est pas signalé dans l’aide consultée : n’en déduisez pas l’intention de la personne."
+        ],
+        "sources": [2, 3]
+      },
+      {
+        "heading": "Faut-il suivre en retour sur Instagram ?",
+        "paragraphs": [
+          "Non, ce n’est pas une obligation. Suivre en retour a du sens si le compte vous intéresse ou si vous le connaissez. Les questions suivantes aident à décider sans pression :"
+        ],
+        "bullets": [
+          "Est-ce que je connais cette personne, ou ce compte publie-t-il quelque chose que j’ai envie de voir dans mon fil ?",
+          "Est-ce un compte que je ne reconnais pas, qui suit beaucoup de monde sans publier ? Rien ne m’oblige à le suivre.",
+          "Si je suis en retour par politesse, est-ce que je regarderai vraiment ses publications ? Chaque abonnement ajoute du contenu à mon fil.",
+          "Si je ne souhaite pas que ce compte me suive, ma vraie question est plutôt de le retirer de mes abonnés ou de le bloquer, pas de le suivre."
+        ],
+        "sources": [4, 5]
+      },
+      {
+        "heading": "Un exemple fictif : Nina, Léo et un compte privé",
+        "paragraphs": [
+          "Nina publie ses photos de randonnée sur un compte public. Léo s’abonne à elle. Sur le profil de Léo, Nina voit désormais « Suivre en retour ». Le compte de Léo est privé : quand Nina clique, une demande part et le bouton indique qu’elle est en attente. Léo n’a pas activé la confirmation automatique ; la demande attend donc qu’il la confirme. Deux jours plus tard, il la confirme et l’abonnement devient réciproque. Tous les comptes et toutes les situations de cet exemple sont fictifs.",
+          "Avant la confirmation, Nina ne figure pas parmi les abonnés de Léo. Si Léo n’avait jamais répondu, l’abonnement serait resté dans un seul sens."
+        ],
+        "sources": [1, 2]
+      },
+      {
+        "heading": "Ce que « Suivre en retour » vous apprend, et ce qu’il ne dit pas",
+        "paragraphs": [
+          "Le bouton montre un état actuel, pas un historique. Il ne dit ni depuis quand la personne vous suit, ni si elle vous suivait déjà auparavant. Si vous ne voyez plus « Suivre en retour » sur un profil, vous ne pouvez pas conclure à un désabonnement sans avoir comparé vos listes : vous avez peut-être suivi ce compte entre-temps, ou l’interface affiche un autre libellé.",
+          "Retirer un abonné ou se désabonner sont des actions différentes. Instagram explique qu’un compte privé peut retirer une personne de ses abonnés et que celle-ci n’en est pas avertie. Pour vous désabonner d’un compte, l’aide Instagram indique d’aller sur son profil, de cliquer sur « Suivi(e) » en haut, puis sur « Ne plus suivre » pour confirmer."
+        ],
+        "sources": [4, 5]
+      },
+      {
+        "heading": "Le sens inverse : les comptes qui ne vous suivent pas en retour",
+        "paragraphs": [
+          "« Suivre en retour » concerne les comptes qui vous suivent sans que vous les suiviez. La question inverse, celle des comptes que vous suivez et qui ne vous suivent pas, se vérifie dans vos listes. Vous pouvez comparer vos abonnements et vos abonnés à la main ou avec un outil.",
+          "UnfollowTracker traite seulement ce sens inverse. Son code lit vos abonnements, puis vos abonnés, et ne retient que les comptes présents dans vos abonnements et absents de vos abonnés. Un compte qui vous suit et que vous ne suivez pas, celui qui affiche « Suivre en retour », n’apparaît donc pas dans ce résultat. L’extension ne propose pas non plus de bouton pour suivre en retour : vous décidez sur Instagram, compte par compte.",
+          "Le scan se lance à la main depuis le panneau, dans l’onglet Instagram où vous êtes connecté, et il respecte les restrictions affichées par Instagram. Il ne conserve pas d’historique des désabonnements : il compare les deux listes au moment de la lecture."
+        ],
+        "sources": [7]
+      }
+    ],
+    "related": [
+      {
+        "label": "Qui ne me suit pas en retour sur Instagram ? 3 méthodes",
+        "route": "guides/non-followers/"
+      },
+      {
+        "label": "Demandes de suivi en attente : pourquoi un compte reste non réciproque",
+        "route": "blog/instagram-pending-follow-requests/"
+      },
+      {
+        "label": "Se désabonner ou supprimer un abonné : la différence",
+        "route": "blog/instagram-unfollow-vs-remove-follower/"
+      }
+    ]
+  },
+  "en": {
+    "title": "Instagram follow back meaning: what the button does",
+    "description": "What “Follow back” means on Instagram, why it can stay pending on a private account, and whether you should follow someone back.",
+    "lead": "On Instagram, “Follow back” means this account already follows you and you do not follow it yet. The button replaces “Follow” on their profile or in your notifications: one click follows them, which makes the follow mutual. If the account is private, your click sends a request that stays pending until the person approves it. You never have to follow back: it is a choice, not a rule.",
+    "sections": [
+      {
+        "heading": "What the “Follow back” button means",
+        "paragraphs": [
+          "An Instagram follow works in one direction. When someone follows you, they join your followers; that does not put you in their followers. The “Follow back” label simply flags this situation: the connection exists on their side, not on yours.",
+          "The button does nothing special. It has the same effect as “Follow”: you add the account to your following and its posts can appear in your feed. Instagram describes the Following feed as the view that shows posts from people you follow, newest first. Once you follow the account, the button goes back to showing your usual follow status.",
+          "The label depends on the current interface: depending on the device, app version or where you see it, Instagram may simply show “Follow”. To check whether an account really follows you, look for its name in your own followers list from your profile."
+        ],
+        "sources": [6]
+      },
+      {
+        "heading": "Public or private account: different outcomes",
+        "paragraphs": [
+          "According to Instagram’s help, anyone on Instagram can follow a public account, while a private account can only be followed by people it approves. The same click on “Follow back” can therefore end in two ways:"
+        ],
+        "bullets": [
+          "Public account: you follow them right away. The follow is mutual from that moment.",
+          "Private account: you send a follow request. Until the person approves it, you are not among their followers and you cannot see their photos and videos.",
+          "Your own account being private does not change this: what matters is the status of the account you want to follow. Yours only determines who can follow you."
+        ],
+        "sources": [1, 2]
+      },
+      {
+        "heading": "“Follow back” pending: why it happens",
+        "paragraphs": [
+          "If your request stays pending after you tap “Follow back”, the account is most likely private. Instagram’s help explains that a private account receives requests under “Notifications”, then “Follow requests”, where the owner chooses “Confirm” or “Delete”. They can also do nothing, in which case the request stays pending.",
+          "Instagram offers private accounts an in-app auto-confirm option for requests from people they already follow. In the English help, the setting is “Automatically confirm anyone you follow”, under “Follow and invite friends”. If the person who follows you has turned it on, your follow-back request can be approved without waiting; otherwise they must confirm it themselves. The help notes one exception: after removing someone from its followers, an account no longer auto-confirms a new request from that person.",
+          "There is no official time after which a request expires. Nothing proves that an unanswered request was seen or ignored either. The help pages consulted do not describe a notification when a request is denied, so do not guess the person’s intentions."
+        ],
+        "sources": [2, 3]
+      },
+      {
+        "heading": "Should you follow back on Instagram?",
+        "paragraphs": [
+          "No, you do not have to. Following back makes sense if the account interests you or if you know the person. These questions help you decide without pressure:"
+        ],
+        "bullets": [
+          "Do I know this person, or does this account post something I want to see in my feed?",
+          "Is it an account I do not recognize, following lots of people without posting? Nothing obliges me to follow it.",
+          "If I follow back out of politeness, will I actually look at their posts? Every follow adds content to my feed.",
+          "If I do not want this account to follow me, my real question is whether to remove or block it, not whether to follow it."
+        ],
+        "sources": [4, 5]
+      },
+      {
+        "heading": "A fictional example: Nina, Leo and a private account",
+        "paragraphs": [
+          "Nina shares hiking photos on a public account. Leo follows her. On Leo’s profile, Nina now sees “Follow back”. Leo’s account is private: when Nina taps, a request goes out and the button shows it is pending. Leo has not turned on auto-confirm, so the request waits for him. Two days later he confirms it and the follow becomes mutual. Every account and situation in this example is fictional.",
+          "Before he confirms, Nina is not among Leo’s followers. Had Leo never responded, the follow would have stayed one-way."
+        ],
+        "sources": [1, 2]
+      },
+      {
+        "heading": "What “Follow back” tells you, and what it does not",
+        "paragraphs": [
+          "The button shows a current state, not a history. It does not say how long the person has followed you, or whether they followed you before. If you no longer see “Follow back” on a profile, you cannot conclude they unfollowed you without comparing your lists: you may have followed them in the meantime, or the interface may show a different label.",
+          "Removing a follower and unfollowing are different actions. Instagram explains that a private account can remove someone from its followers without that person being notified. To unfollow an account, go to its profile, click “Following”, then “Unfollow”."
+        ],
+        "sources": [4, 5]
+      },
+      {
+        "heading": "The other direction: accounts that do not follow you back",
+        "paragraphs": [
+          "“Follow back” is about accounts that follow you while you do not follow them. The opposite question, accounts you follow that do not follow you, is answered by checking your lists. You can compare your following and followers by hand or with a tool.",
+          "UnfollowTracker only handles this opposite direction. Its code reads your following list, then your followers, and keeps only accounts that are in your following and missing from your followers. An account that follows you without you following it, the one showing “Follow back”, therefore does not appear in this result. The extension has no follow-back button either: you decide on Instagram, one account at a time.",
+          "You start the scan yourself from the panel, in the Instagram tab where you are signed in, and it respects the restrictions Instagram displays. It keeps no unfollow history: it compares both lists at the time they are read."
+        ],
+        "sources": [7]
+      }
+    ],
+    "related": [
+      {
+        "label": "Who doesn’t follow me back on Instagram? 3 methods",
+        "route": "guides/non-followers/"
+      },
+      {
+        "label": "Pending follow requests: why a follow can still be non-reciprocal",
+        "route": "blog/instagram-pending-follow-requests/"
+      },
+      {
+        "label": "Unfollowing vs removing a follower: the difference",
+        "route": "blog/instagram-unfollow-vs-remove-follower/"
+      }
+    ]
+  }
+}
