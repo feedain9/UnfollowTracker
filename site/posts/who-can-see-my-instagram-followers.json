@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "slug": "who-can-see-my-instagram-followers",
+  "intent": "savoir qui peut voir sa propre liste d’abonnés et d’abonnements Instagram selon que le compte est public ou privé, et comment limiter cette visibilité avec les réglages officiels",
+  "status": "published",
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "sources": [
+    {
+      "url": "https://help.instagram.com/517073653436611/?cms_platform=www",
+      "title": "Instagram Help Center — Differences between public and private accounts on Instagram (versions anglaise et française)",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "url": "https://help.instagram.com/667810236572057/?cms_platform=www",
+      "title": "Instagram Help Center — Manage privacy on Instagram",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "url": "https://help.instagram.com/448523408565555/?cms_platform=www",
+      "title": "Instagram Help Center — Make your Instagram account private (Computer Help)",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "url": "https://help.instagram.com/413012278753813/?cms_platform=www",
+      "title": "Instagram Help Center — Remove a follower on Instagram (Computer Help, versions anglaise et française)",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/feedain9/UnfollowTracker/fdcc1298aa11faeb6858447d2449273f34fb6bd3/src/scripts/content.js",
+      "title": "UnfollowTracker — lecture des listes du compte connecté et stockage local du dernier scan complet",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/feedain9/UnfollowTracker/fdcc1298aa11faeb6858447d2449273f34fb6bd3/src/scripts/telemetry.js",
+      "title": "UnfollowTracker — statistiques anonymes sans identifiants, pseudonymes ni listes Instagram",
+      "checkedAt": "2026-12-14"
+    }
+  ],
+  "fr": {
+    "title": "Qui peut voir mes abonnés Instagram ? Compte public ou privé",
+    "description": "Compte public : tout le monde sur Instagram voit vos abonnés. Compte privé : vos abonnés seulement, sauf les comptes publics de vos listes.",
+    "lead": "Si votre compte Instagram est public, n’importe qui sur Instagram peut voir vos abonnés et vos abonnements. S’il est privé, l’aide officielle réserve à vos abonnés la vue des comptes privés présents dans vos listes, mais précise que les comptes publics que vous suivez ou qui vous suivent restent visibles par tout le monde sur Instagram et Threads. L’aide consultée ne décrit aucun réglage distinct pour masquer la liste ; les leviers documentés sont le passage en privé, la suppression d’un abonné et le blocage.",
+    "sections": [
+      {
+        "heading": "Ce que dit le tableau officiel d’Instagram",
+        "paragraphs": [
+          "La page d’aide « Différences entre les comptes publics et privés », consultée le 14 décembre 2026 en anglais et en français, compare les deux réglages ligne par ligne. Trois lignes répondent directement à la question des listes.",
+          "Le point qui surprend souvent est la deuxième ligne : passer en privé ne masque pas, d’après ce tableau, les liens avec des comptes publics. Seuls les comptes privés de vos listes deviennent réservés à vos abonnés."
+        ],
+        "bullets": [
+          "Qui peut vous suivre : tout le monde sur Instagram si le compte est public ; seulement les personnes que vous approuvez s’il est privé.",
+          "Qui peut voir les comptes publics que vous suivez et ceux qui vous suivent : tout le monde sur Instagram et Threads, que votre compte soit public ou privé.",
+          "Qui peut voir les comptes privés que vous suivez et les comptes privés qui vous suivent : tout le monde sur Instagram si votre compte est public ; vos abonnés s’il est privé."
+        ],
+        "sources": [1]
+      },
+      {
+        "heading": "Deux pages d’aide, deux niveaux de détail",
+        "paragraphs": [
+          "La page de conseils « Gérer la confidentialité sur Instagram » formule la règle plus simplement : lorsque vous rendez vos publications privées, toute personne qui veut voir vos publications, vos abonnés ou vos abonnements doit d’abord vous envoyer une demande de suivi.",
+          "Ce résumé ne mentionne pas l’exception des comptes publics présente dans le tableau comparatif. Nous retenons le tableau, plus précis, pour répondre ligne par ligne, sans affirmer comment chaque interface l’applique aujourd’hui. Si un affichage vous semble contraire à ces pages, référez-vous à l’aide proposée par Instagram plutôt qu’à une astuce non officielle."
+        ],
+        "sources": [1, 2]
+      },
+      {
+        "heading": "Un exemple fictif : le compte privé de Lina",
+        "paragraphs": [
+          "Lina gère carnet_lina, un compte privé. Elle suit cafe_public, un compte public, et studio_prive, un compte privé. Elle est suivie par velo_public, public, et par amie_privee, privée. Noé ne suit pas Lina. Tous ces comptes et situations sont fictifs.",
+          "D’après le tableau officiel, Noé peut voir les liens de Lina avec cafe_public et velo_public, car ces comptes sont publics. Les liens avec studio_prive et amie_privee sont réservés aux abonnés de Lina. Si carnet_lina était public, Noé pourrait voir les quatre."
+        ],
+        "sources": [1]
+      },
+      {
+        "heading": "Passer son compte en privé, pas à pas",
+        "paragraphs": [
+          "C’est le réglage officiel qui réduit le plus la visibilité de vos listes. L’aide Instagram décrit ce parcours sur ordinateur."
+        ],
+        "steps": [
+          "Cliquez sur « Plus » en bas à gauche, puis sur « Paramètres ».",
+          "Sous « Qui peut voir votre contenu », cliquez sur « Confidentialité du compte ».",
+          "Cliquez sur l’interrupteur à côté de « Compte privé », puis confirmez avec « Passer à un compte privé »."
+        ],
+        "sources": [3]
+      },
+      {
+        "heading": "Les limites de ce réglage",
+        "paragraphs": [
+          "Les profils professionnels ne peuvent pas être définis comme privés ; il faut d’abord revenir à un compte personnel. Les comptes des moins de 18 ans sont privés par défaut, et l’aide précise des conditions particulières pour les adolescents qui veulent repasser en public.",
+          "Le mode privé ne concerne pas l’identité du profil : la photo, le nom, le nom d’utilisateur et la bio restent visibles sur Instagram et en dehors. Il ne masque pas non plus, d’après le tableau, les comptes publics de vos listes. Enfin, il ne retire pas les personnes qui vous suivent déjà : elles restent vos abonnées et continuent de voir ce que le mode privé leur réserve."
+        ],
+        "sources": [1, 3]
+      },
+      {
+        "heading": "Retirer l’accès à une personne précise",
+        "paragraphs": [
+          "Si votre compte est privé, vous pouvez supprimer quelqu’un de vos abonnés : depuis votre profil, cliquez sur « Followers », puis sur « Supprimer » à côté du compte et confirmez. La personne n’est pas avertie. Une fois supprimée, elle ne fait plus partie des abonnés à qui le mode privé réserve vos listes.",
+          "L’aide mentionne aussi le blocage pour qu’une personne ne puisse plus vous suivre ; elle n’est pas avertie non plus. Ces actions se font sur Instagram, compte par compte."
+        ],
+        "sources": [1, 4]
+      },
+      {
+        "heading": "Ce qu’UnfollowTracker change, ou ne change pas, à cette visibilité",
+        "paragraphs": [
+          "Rien. L’extension lit les listes du compte connecté dans votre onglet Instagram, puis enregistre le dernier scan complet dans le stockage local du navigateur. Elle ne modifie aucun réglage de confidentialité et ne publie pas vos listes. Ses statistiques d’usage anonymes, désactivables, n’envoient ni identifiant, ni pseudonyme, ni liste Instagram.",
+          "Elle ne permet pas non plus de voir les listes d’un autre compte. Elle compare uniquement vos abonnements et vos abonnés, actuels, pour repérer les comptes qui ne vous suivent pas en retour. Ce n’est pas un historique des désabonnements."
+        ],
+        "sources": [5, 6]
+      }
+    ],
+    "related": [
+      {
+        "label": "Qui ne me suit pas en retour sur Instagram ? Le guide",
+        "route": "guides/non-followers/"
+      },
+      {
+        "label": "Compte Instagram privé : que peut comparer UnfollowTracker ?",
+        "route": "blog/private-instagram-account-scan-limits/"
+      },
+      {
+        "label": "Se désabonner ou supprimer un abonné Instagram : quelle différence ?",
+        "route": "blog/instagram-unfollow-vs-remove-follower/"
+      }
+    ]
+  },
+  "en": {
+    "title": "Who can see my followers on Instagram? Public vs private accounts",
+    "description": "Public account: anyone on Instagram can see your followers. Private: only your followers, except public accounts on your lists.",
+    "lead": "If your Instagram account is public, anyone on Instagram can see your followers and the accounts you follow. If it is private, Instagram’s help limits the private accounts on your lists to your followers, but says the public accounts you follow or that follow you remain visible to anyone on Instagram and Threads. The help pages we checked describe no separate setting to hide the list; the documented options are going private, removing a follower and blocking.",
+    "sections": [
+      {
+        "heading": "What Instagram’s official table says",
+        "paragraphs": [
+          "The “Differences between public and private accounts” help page, checked in English and French on 14 December 2026, compares both settings row by row. Three rows answer the question about your lists directly.",
+          "The row that often surprises people is the second one: according to this table, going private does not hide your connections with public accounts. Only the private accounts on your lists become limited to your followers."
+        ],
+        "bullets": [
+          "Who can follow you: anyone on Instagram if your account is public; only people you approve if it is private.",
+          "Who can see public accounts you follow and who follow you: anyone on Instagram and Threads, whether your account is public or private.",
+          "Who can see private accounts you follow and private accounts that follow you: anyone on Instagram if your account is public; your followers if it is private."
+        ],
+        "sources": [1]
+      },
+      {
+        "heading": "Two help pages, two levels of detail",
+        "paragraphs": [
+          "Instagram’s “Manage privacy on Instagram” tips page puts the rule more simply: when you set your posts to private, anyone who wants to see your posts, followers or following list has to send you a follow request first.",
+          "That summary does not mention the public-account exception in the comparison table. We rely on the more detailed table for a row-by-row answer, without claiming how every interface applies it today. If what you see seems to contradict these pages, use Instagram’s own help rather than an unofficial trick."
+        ],
+        "sources": [1, 2]
+      },
+      {
+        "heading": "A fictional example: Lina’s private account",
+        "paragraphs": [
+          "Lina runs lina_notebook, a private account. She follows public_cafe, a public account, and private_studio, a private one. She is followed by public_cyclist, who is public, and by private_friend, who is private. Noah does not follow Lina. Every account and situation here is fictional.",
+          "According to the official table, Noah can see Lina’s connections with public_cafe and public_cyclist, because those accounts are public. Her connections with private_studio and private_friend are limited to Lina’s followers. If lina_notebook were public, Noah could see all four."
+        ],
+        "sources": [1]
+      },
+      {
+        "heading": "Make your account private, step by step",
+        "paragraphs": [
+          "This is the official setting that limits your lists the most. Instagram’s help gives this desktop workflow."
+        ],
+        "steps": [
+          "Click “More” in the bottom left, then click “Settings”.",
+          "Under “Who can see your content”, click “Account privacy”.",
+          "Click the toggle next to “Private account”, then confirm with “Switch to private”."
+        ],
+        "sources": [3]
+      },
+      {
+        "heading": "The limits of this setting",
+        "paragraphs": [
+          "Business profiles cannot be made private; you first have to switch back to a personal account. Accounts of people under 18 are private by default, and the help describes specific conditions for teens who want to switch to public.",
+          "Going private does not cover your profile identity: your profile photo, name, username and bio remain visible on and off Instagram. According to the table, it does not hide the public accounts on your lists either. Finally, it does not remove people who already follow you: they stay your followers and keep seeing what a private account shares with followers."
+        ],
+        "sources": [1, 3]
+      },
+      {
+        "heading": "Remove access for one specific person",
+        "paragraphs": [
+          "If your account is private, you can remove someone from your followers: from your profile, click “Followers”, then “Remove” next to the account, and confirm. The person is not notified. Once removed, they are no longer one of the followers a private account shares its lists with.",
+          "The help also mentions blocking someone so they can no longer follow you; they are not notified either. Both actions happen on Instagram, one account at a time."
+        ],
+        "sources": [1, 4]
+      },
+      {
+        "heading": "What UnfollowTracker changes about this visibility, and what it doesn’t",
+        "paragraphs": [
+          "Nothing. The extension reads the lists of the signed-in account in your Instagram tab, then saves the last complete scan in the browser’s local storage. It changes no privacy setting and does not publish your lists. Its anonymous usage statistics, which you can turn off, never send Instagram IDs, usernames or lists.",
+          "It cannot show another account’s lists either. It only compares your current following and followers to find accounts that don’t follow you back. It is not an unfollow history."
+        ],
+        "sources": [5, 6]
+      }
+    ],
+    "related": [
+      {
+        "label": "Who doesn’t follow me back on Instagram? The guide",
+        "route": "guides/non-followers/"
+      },
+      {
+        "label": "Private Instagram accounts: what can UnfollowTracker compare?",
+        "route": "blog/private-instagram-account-scan-limits/"
+      },
+      {
+        "label": "Unfollow or remove an Instagram follower: what’s the difference?",
+        "route": "blog/instagram-unfollow-vs-remove-follower/"
+      }
+    ]
+  }
+}
