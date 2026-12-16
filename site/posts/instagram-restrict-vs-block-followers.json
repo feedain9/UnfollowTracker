@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "slug": "instagram-restrict-vs-block-followers",
+  "intent": "comprendre la différence entre restreindre et bloquer un compte Instagram, leur effet documenté sur les listes d’abonnés et d’abonnements, et ce que cela change dans le résultat non réciproque",
+  "status": "published",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "sources": [
+    {
+      "url": "https://help.instagram.com/2638385956221960/?cms_platform=www",
+      "title": "Instagram Help Center — Restrict or unrestrict someone on Instagram (versions anglaise et française)",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "url": "https://about.instagram.com/blog/announcements/stand-up-against-bullying-with-restrict",
+      "title": "Instagram — Introducing the “Restrict” Feature to Protect Against Bullying, 2 octobre 2019, mis à jour le 30 mai 2024",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "url": "https://help.instagram.com/447613741984126/?cms_platform=www",
+      "title": "Instagram Help Center — What happens when you block someone on Instagram",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "url": "https://help.instagram.com/413012278753813/?cms_platform=www",
+      "title": "Instagram Help Center — Remove a follower on Instagram (Computer Help, versions anglaise et française)",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "url": "https://help.instagram.com/454180787965921/?cms_platform=www",
+      "title": "Instagram Help Center — Block or unblock someone on Instagram",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "url": "https://help.instagram.com/461525818338125/?cms_platform=www",
+      "title": "Instagram Help Center — How to see who you’ve blocked on Instagram and unblock them (Computer Help)",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "url": "https://mydigitalworld.fb.com/ssa/lesson/options-for-controlling-your-experience-on-instagram-facebook-messenger-and-whatsapp/",
+      "title": "Meta — My Digital World, Options for Controlling Your Experience, sections Block, Mute et Restrict",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/feedain9/UnfollowTracker/072dd86026fb5364846f449e733a8bc421429a0f/src/scripts/content.js",
+      "title": "UnfollowTracker — lecture des deux listes, comparaison des identifiants et confirmation d’un désabonnement individuel",
+      "checkedAt": "2026-12-16"
+    }
+  ],
+  "fr": {
+    "title": "Restreindre ou bloquer sur Instagram : ça fait quoi sur vos abonnés ?",
+    "description": "Restreindre limite les interactions sans toucher aux listes ; bloquer empêche la personne de vous suivre. Ce que chaque action change dans vos résultats.",
+    "lead": "Restreindre un compte Instagram limite ses interactions avec vous : ses nouveaux commentaires ne sont visibles que par lui, ses messages passent dans vos invitations et il ne voit plus si vous êtes en ligne. Parmi les effets qu’Instagram décrit, aucun ne concerne vos listes d’abonnés ou d’abonnements. Bloquer va plus loin : l’aide officielle indique que vous pouvez bloquer une personne pour qu’elle ne puisse plus vous suivre. Dans UnfollowTracker, un compte restreint garde donc sa place dans la comparaison, tandis qu’un compte bloqué quitte vos abonnés au prochain scan complet.",
+    "sections": [
+      {
+        "heading": "Restreindre : moins d’interactions, mêmes listes",
+        "paragraphs": [
+          "La page d’aide « Restreindre un compte Instagram », consultée le 16 décembre 2026 en anglais et en français, liste ce qui change quand vous restreignez quelqu’un. Instagram a présenté cette fonction en 2019 comme un moyen de vous protéger discrètement tout en gardant un œil sur la personne, pour les cas où l’on hésite à bloquer. Une mise à jour de mai 2024 l’a étendue aux identifications et aux mentions.",
+          "Aucun de ces effets ne mentionne un désabonnement, ni de votre part ni de la sienne. Ni la page d’aide ni l’annonce ne décrivent de changement dans les listes : si la personne vous suivait, elle figure toujours dans vos abonnés d’après ces descriptions, et votre abonnement à son compte n’est pas présenté comme modifié."
+        ],
+        "bullets": [
+          "Elle ne voit plus quand vous êtes en ligne ni si vous avez lu ses messages.",
+          "Ses nouveaux commentaires sur vos publications ne sont visibles que par elle ; vous pouvez les afficher, les approuver, les supprimer ou les ignorer.",
+          "Vous ne recevez plus de notifications pour ses futurs commentaires.",
+          "Votre discussion passe de la boîte principale aux invitations, et ses futurs messages y arrivent directement.",
+          "Depuis la mise à jour de 2024, elle ne peut plus vous identifier ni vous mentionner dans ses publications, ni remixer vos reels."
+        ],
+        "sources": [1, 2, 7]
+      },
+      {
+        "heading": "Bloquer : la personne ne peut plus vous suivre",
+        "paragraphs": [
+          "La page d’aide « Supprimer un follower sur Instagram » le formule directement : vous pouvez bloquer une personne pour qu’elle ne puisse plus vous suivre. La page anglaise dit la même chose (« to get them to stop following you »). Les autres pages officielles décrivent le reste des effets. Les personnes bloquées ne sont pas averties.",
+          "Les pages consultées ne disent pas explicitement ce que devient votre propre abonnement au compte que vous bloquez. Plutôt que de le supposer, vérifiez votre liste d’abonnements sur Instagram après le blocage."
+        ],
+        "bullets": [
+          "Selon Meta, la personne ne peut plus voir vos photos et vidéos ni rechercher votre profil.",
+          "Ses mentions J’aime et ses commentaires sont retirés de vos photos et vidéos ; les débloquer ne les restaure pas.",
+          "Elle ne peut plus mentionner votre nom d’utilisateur ni vous identifier.",
+          "Vos discussions restent dans votre boîte Direct, mais vous ne pouvez plus lui écrire ; ses messages envoyés pendant le blocage ne vous sont pas livrés, même après un déblocage.",
+          "Depuis l’application, vous pouvez bloquer son profil seul ou aussi ses autres profils existants et futurs ; un profil de cette personne que vous suivez déjà doit être bloqué séparément."
+        ],
+        "sources": [3, 4, 5, 7]
+      },
+      {
+        "heading": "Restreindre, bloquer, mettre en sourdine ou supprimer : l’effet sur les listes",
+        "paragraphs": [
+          "Ces commandes se ressemblent dans les menus, mais elles n’agissent pas au même endroit. Pour une question de listes, seules deux d’entre elles retirent la personne de vos abonnés d’après l’aide officielle : le blocage et la suppression d’un abonné. L’aide indique d’ailleurs que, si vous ne voulez pas bloquer quelqu’un, vous pouvez le supprimer de vos abonnés ou le restreindre à la place."
+        ],
+        "bullets": [
+          "Restreindre : limite commentaires, messages et indicateurs d’activité ; aucun effet décrit sur les listes.",
+          "Bloquer : la personne ne peut plus vous suivre ; effet sur votre propre abonnement non précisé dans les pages consultées.",
+          "Mettre en sourdine : masque ses publications ou ses stories de votre fil, sans vous désabonner.",
+          "Supprimer un abonné : retire la personne de vos abonnés ; l’aide sur ordinateur décrit cette commande pour un compte privé."
+        ],
+        "sources": [3, 4, 7]
+      },
+      {
+        "heading": "Ce que cela change dans UnfollowTracker",
+        "paragraphs": [
+          "UnfollowTracker lit vos abonnements, puis vos abonnés, et retient les comptes dont l’identifiant figure dans la première liste mais pas dans la seconde. L’extension ne lit aucun réglage de restriction, de blocage ou de sourdine : elle ne voit que les deux listes renvoyées par Instagram au moment du scan.",
+          "Un compte restreint reste donc là où il était dans la comparaison. S’il vous suivait en retour, il reste réciproque ; s’il ne vous suivait pas, il reste parmi les non-réciproques. Un compte bloqué ne figure plus parmi vos abonnés : s’il apparaît encore dans vos abonnements lors du scan suivant, le calcul le classera comme non réciproque ; s’il n’apparaît dans aucune des deux listes, il ne sera pas du tout dans le résultat.",
+          "Le résultat affiché reste celui du dernier scan complet enregistré. Il ne se met pas à jour quand vous restreignez ou bloquez quelqu’un : seul un nouveau scan, lancé manuellement, compare les listes actuelles. Enfin, le scan ne peut pas révéler qui vous a restreint ou bloqué. Un compte qui ne vous suit pas peut avoir de nombreuses raisons de ne pas figurer dans vos abonnés, et l’extension ne les distingue pas."
+        ],
+        "sources": [8]
+      },
+      {
+        "heading": "Un exemple fictif : un compte restreint, un compte bloqué",
+        "paragraphs": [
+          "compte_atelier et profil_nina se suivent mutuellement, tout comme compte_atelier et profil_hugo. Le dernier scan complet ne contient donc aucun des deux profils parmi les non-réciproques. Tous les noms de cet exemple sont fictifs.",
+          "compte_atelier restreint profil_nina après une série de commentaires désagréables, puis bloque profil_hugo. Tant qu’aucun nouveau scan n’est lancé, le panneau affiche exactement le même résultat qu’avant.",
+          "Au scan suivant, profil_nina reste réciproque : la restriction n’est pas décrite comme touchant aux listes. profil_hugo ne fait plus partie des abonnés. Si compte_atelier voit encore profil_hugo dans ses abonnements, il apparaîtra comme non réciproque ; sinon, il disparaîtra du calcul. Dans les deux cas, ce changement vient du blocage décidé par compte_atelier, pas d’un choix de Hugo."
+        ],
+        "sources": [3, 4, 8]
+      },
+      {
+        "heading": "Choisir et vérifier, pas à pas",
+        "paragraphs": [
+          "UnfollowTracker ne propose ni restriction ni blocage : ces commandes se trouvent sur Instagram, par exemple dans le menu Options du profil concerné. Dans le panneau, « Ne plus suivre » demande seulement la confirmation d’un désabonnement individuel. Si Instagram ne confirme pas ce désabonnement, l’extension affiche une erreur et vous invite à vérifier le profil avant de réessayer."
+        ],
+        "steps": [
+          "Décidez de ce que vous voulez changer : les interactions seulement (restreindre), la relation et l’accès à votre profil (bloquer), ou seulement votre fil (sourdine).",
+          "Appliquez le réglage sur Instagram. Sur ordinateur, la liste des comptes bloqués se trouve dans Plus, puis Paramètres, puis Bloqués, sous « Qui peut voir votre contenu ».",
+          "Après un blocage, ouvrez votre liste d’abonnements sur Instagram pour vérifier si le compte y figure encore.",
+          "Lancez manuellement un nouveau scan dans UnfollowTracker, gardez l’onglet Instagram connecté ouvert et respectez toute restriction affichée par Instagram.",
+          "Lisez le résultat comme une comparaison datée des deux listes, sans en déduire les réglages ou les intentions d’une autre personne."
+        ],
+        "sources": [1, 6, 8]
+      },
+      {
+        "heading": "Les limites de cette réponse",
+        "paragraphs": [
+          "Cet article s’appuie sur les pages d’aide d’Instagram et de Meta consultées le 16 décembre 2026. Instagram peut faire évoluer ces fonctions, leurs noms ou leurs effets, et certaines options diffèrent entre l’application et la version ordinateur. En cas de doute, la page d’aide actuelle et ce que vous voyez dans votre compte font foi.",
+          "UnfollowTracker reste une comparaison ponctuelle des listes du compte connecté. Il ne tient pas d’historique des désabonnements, n’importe pas l’archive Instagram et ne détecte ni restriction, ni blocage, ni sourdine."
+        ],
+        "sources": [1, 3, 8]
+      }
+    ],
+    "related": [
+      {
+        "label": "Comprendre ce que signifie un compte non réciproque",
+        "route": "guides/non-followers/"
+      },
+      {
+        "label": "Sourdine Instagram : pourquoi le compte reste dans vos résultats",
+        "route": "blog/instagram-mute-non-reciprocal-results/"
+      },
+      {
+        "label": "Distinguer désabonnement et suppression d’un abonné",
+        "route": "blog/instagram-unfollow-vs-remove-follower/"
+      }
+    ]
+  },
+  "en": {
+    "title": "Restrict vs block on Instagram: what changes in your follower lists",
+    "description": "Restricting limits interactions without touching your lists; blocking stops the person following you. What each action changes in your results.",
+    "lead": "Restricting an Instagram account limits how it can interact with you: its new comments are visible only to that person, its messages move to your message requests, and it can no longer see when you’re online. None of the effects Instagram lists concerns your followers or following lists. Blocking goes further: the official help says you can block someone to get them to stop following you. In UnfollowTracker, a restricted account therefore keeps its place in the comparison, while a blocked account leaves your followers at the next complete scan.",
+    "sections": [
+      {
+        "heading": "Restrict: fewer interactions, same lists",
+        "paragraphs": [
+          "The “Restrict or unrestrict someone on Instagram” help page, checked on December 16, 2026 in English and French, lists what changes when you restrict someone. Instagram introduced the feature in 2019 as a way to quietly protect your account while still keeping an eye on the person, for situations where people hesitate to block. A May 2024 update extended it to tags and mentions.",
+          "None of these effects mentions an unfollow, either by you or by them. Neither the help page nor the announcement describes any change to the lists: according to these descriptions, if the person followed you, they are still among your followers, and your follow of their account is not presented as changed."
+        ],
+        "bullets": [
+          "They can no longer see when you’re online or whether you’ve read their messages.",
+          "Their new comments on your posts are visible only to them; you can view, approve, delete or ignore those comments.",
+          "You no longer get notifications for their future comments.",
+          "Your chat moves from your main inbox to message requests, and their future messages go there directly.",
+          "Since the 2024 update, they can no longer tag or mention you in their posts or remix your reels."
+        ],
+        "sources": [1, 2, 7]
+      },
+      {
+        "heading": "Block: the person can no longer follow you",
+        "paragraphs": [
+          "The “Remove a follower on Instagram” help page puts it plainly: you can also block someone to get them to stop following you. The French version says the same. Other official pages describe the rest of the effects. People aren’t notified when you block them.",
+          "The pages checked do not explicitly say what happens to your own follow of the account you block. Rather than assume it, check your following list on Instagram after blocking."
+        ],
+        "bullets": [
+          "According to Meta, the person can no longer view your photos and videos or search for your profile.",
+          "Their likes and comments are removed from your photos and videos; unblocking does not restore them.",
+          "They can no longer mention your username or tag you.",
+          "Your chats stay in your Direct inbox, but you can no longer message them; messages they send while blocked are not delivered, even after you unblock them.",
+          "From the app, you can block only their profile, or also their other existing and future profiles; a profile of theirs that you already follow must be blocked separately."
+        ],
+        "sources": [3, 4, 5, 7]
+      },
+      {
+        "heading": "Restrict, block, mute or remove: the effect on your lists",
+        "paragraphs": [
+          "These commands sit side by side in the menus, but they act on different things. For a question about lists, only two of them remove the person from your followers according to the official help: blocking and removing a follower. The help also notes that if you don’t want to block someone, you can remove them as a follower or restrict them instead."
+        ],
+        "bullets": [
+          "Restrict: limits comments, messages and activity indicators; no described effect on your lists.",
+          "Block: the person can no longer follow you; the effect on your own follow is not stated in the pages checked.",
+          "Mute: hides their posts or stories from your feed without unfollowing them.",
+          "Remove a follower: takes the person out of your followers; the computer help describes this command for a private account."
+        ],
+        "sources": [3, 4, 7]
+      },
+      {
+        "heading": "What this changes in UnfollowTracker",
+        "paragraphs": [
+          "UnfollowTracker reads your following list, then your followers list, and keeps the accounts whose ID is in the first list but not the second. The extension reads no restrict, block or mute setting: it only sees the two lists Instagram returns during the scan.",
+          "A restricted account therefore stays where it was in the comparison. If it followed you back, it remains mutual; if it didn’t, it remains non-reciprocal. A blocked account is no longer among your followers: if it still appears in your following list at the next scan, the comparison will classify it as non-reciprocal; if it appears in neither list, it won’t be in the results at all.",
+          "The results shown are those of the last saved complete scan. They don’t update when you restrict or block someone: only a new scan, started manually, compares the current lists. Finally, a scan cannot reveal who restricted or blocked you. An account that doesn’t follow you can be missing from your followers for many reasons, and the extension doesn’t tell them apart."
+        ],
+        "sources": [8]
+      },
+      {
+        "heading": "A fictional example: one restricted account, one blocked account",
+        "paragraphs": [
+          "studio_account and nina_profile follow each other, and so do studio_account and hugo_profile. The last complete scan therefore lists neither profile as non-reciprocal. All account names in this example are fictional.",
+          "studio_account restricts nina_profile after a run of unpleasant comments, then blocks hugo_profile. Until a new scan runs, the panel shows exactly the same results as before.",
+          "At the next scan, nina_profile is still mutual: restricting is not described as touching the lists. hugo_profile is no longer a follower. If studio_account still sees hugo_profile in its following list, Hugo will appear as non-reciprocal; otherwise, Hugo drops out of the comparison. Either way, the change comes from the block studio_account chose, not from a decision by Hugo."
+        ],
+        "sources": [3, 4, 8]
+      },
+      {
+        "heading": "Choose and check, step by step",
+        "paragraphs": [
+          "UnfollowTracker offers neither restrict nor block: those controls live on Instagram, for example in the Options menu of the relevant profile. In the panel, “Unfollow” only asks you to confirm an individual unfollow. If Instagram doesn’t confirm that unfollow, the extension shows an error and asks you to check the profile before trying again."
+        ],
+        "steps": [
+          "Decide what you want to change: interactions only (restrict), the relationship and access to your profile (block), or only your feed (mute).",
+          "Apply the setting on Instagram. On a computer, your blocked accounts are under More, then Settings, then Blocked, below “Who can see your content”.",
+          "After blocking, open your following list on Instagram to check whether the account is still there.",
+          "Start a new scan manually in UnfollowTracker, keep the signed-in Instagram tab open and respect any restriction Instagram shows.",
+          "Read the result as a dated comparison of the two lists, without inferring another person’s settings or intentions from it."
+        ],
+        "sources": [1, 6, 8]
+      },
+      {
+        "heading": "The limits of this answer",
+        "paragraphs": [
+          "This article relies on Instagram and Meta help pages checked on December 16, 2026. Instagram can change these features, their names or their effects, and some options differ between the app and the computer version. If in doubt, the current help page and what you see in your own account take precedence.",
+          "UnfollowTracker remains a point-in-time comparison of the signed-in account’s lists. It keeps no unfollow history, doesn’t import the Instagram archive, and detects neither restricting, blocking nor muting."
+        ],
+        "sources": [1, 3, 8]
+      }
+    ],
+    "related": [
+      {
+        "label": "Understand what a non-reciprocal account means",
+        "route": "guides/non-followers/"
+      },
+      {
+        "label": "Muting on Instagram: why an account stays in your results",
+        "route": "blog/instagram-mute-non-reciprocal-results/"
+      },
+      {
+        "label": "Tell unfollowing apart from removing a follower",
+        "route": "blog/instagram-unfollow-vs-remove-follower/"
+      }
+    ]
+  }
+}
