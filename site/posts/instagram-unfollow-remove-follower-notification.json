@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "slug": "instagram-unfollow-remove-follower-notification",
+  "intent": "savoir si Instagram prévient la personne quand on se désabonne, quand on supprime un follower ou quand on la bloque, et ce qu’elle peut tout de même remarquer dans ses listes",
+  "status": "published",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "sources": [
+    {
+      "url": "https://help.instagram.com/286340048138725/?cms_platform=iphone-app",
+      "title": "Instagram Help Center — Unfollow someone on Instagram / Ne plus suivre un utilisateur (iPhone App Help, versions anglaise et française)",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "url": "https://help.instagram.com/286340048138725/?cms_platform=www",
+      "title": "Instagram Help Center — Unfollow someone on Instagram / Ne plus suivre un utilisateur (Computer Help, versions anglaise et française)",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "url": "https://help.instagram.com/413012278753813/?cms_platform=www",
+      "title": "Instagram Help Center — Remove a follower on Instagram / Supprimer un follower (Computer Help et iPhone App Help, versions anglaise et française)",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "url": "https://help.instagram.com/454180787965921/?cms_platform=www",
+      "title": "Instagram Help Center — Block or unblock someone on Instagram",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "url": "https://help.instagram.com/447613741984126/?cms_platform=www",
+      "title": "Instagram Help Center — What happens when you block someone on Instagram",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "url": "https://help.instagram.com/517073653436611/?cms_platform=www",
+      "title": "Instagram Help Center — Differences between public and private accounts / Différences entre les comptes publics et privés",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/feedain9/UnfollowTracker/blob/ccb3495ea6d908c4a66e02e138f2f4480839f977/src/scripts/content.js#L263-L296",
+      "title": "UnfollowTracker — désabonnement individuel confirmé par Instagram",
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "url": "https://github.com/feedain9/UnfollowTracker/blob/ccb3495ea6d908c4a66e02e138f2f4480839f977/src/scripts/content.js#L89-L121",
+      "title": "UnfollowTracker — lecture des deux listes et comparaison des identifiants",
+      "checkedAt": "2026-12-23"
+    }
+  ],
+  "fr": {
+    "title": "Quand on supprime un follower sur Instagram, est-il notifié ? Et si on se désabonne ?",
+    "description": "Se désabonner, supprimer un follower, bloquer : Instagram ne prévient pas la personne. Ce que dit l’aide officielle et ce qu’elle peut tout de même voir.",
+    "lead": "Non. D’après l’aide officielle d’Instagram consultée le 23 décembre 2026, la personne ne reçoit aucune notification quand vous supprimez un follower, ni quand vous la bloquez. Pour le simple désabonnement, la version iPhone de l’aide indique aussi que les personnes ne sont pas informées. Absence de notification ne veut pas dire action invisible : la personne peut constater le changement dans ses propres listes ou sur votre profil.",
+    "sections": [
+      {
+        "heading": "La réponse courte, action par action",
+        "paragraphs": [
+          "Trois actions sont souvent confondues. Elles ne touchent pas la même liste, mais aucune ne déclenche de notification d’après les pages d’aide consultées en anglais et en français."
+        ],
+        "bullets": [
+          "Ne plus suivre quelqu’un : il quitte vos abonnements. L’aide pour l’application iPhone écrit que « les personnes ne seront pas informées » lorsque vous arrêtez de les suivre.",
+          "Supprimer un follower : la personne quitte vos abonnés. L’aide écrit qu’elle « ne reçoit pas de message » lui indiquant que vous l’avez supprimée. Cette commande est décrite pour un compte privé.",
+          "Bloquer : l’aide indique que vous pouvez bloquer une personne « pour qu’elle ne puisse plus vous suivre » et que les personnes bloquées ne sont pas averties."
+        ],
+        "sources": [1, 3, 4, 5]
+      },
+      {
+        "heading": "Se désabonner : ce que dit l’aide Instagram",
+        "paragraphs": [
+          "La page « Ne plus suivre un utilisateur » donne le même parcours sur ordinateur et sur téléphone. Le 23 décembre 2026, sa version iPhone ajoute qu’après le désabonnement le profil affiche « Suivre » au lieu de « Suivi(e) », et que la personne n’est pas informée. La version ordinateur de la même page ne mentionne pas la notification ; elle ne dit pas non plus le contraire.",
+          "Sur un compte privé, ne plus suivre a une conséquence pour vous : le tableau officiel des comptes publics et privés indique que seuls les followers voient les photos et vidéos d’un compte privé, et que seules les personnes approuvées peuvent le suivre. Pour revoir ses publications, il faudra donc refaire une demande que la personne devra accepter."
+        ],
+        "steps": [
+          "Ouvrez le profil de la personne que vous ne souhaitez plus suivre.",
+          "Choisissez « Suivi(e) », puis « Ne plus suivre » pour confirmer.",
+          "Vérifiez que le bouton du profil affiche désormais « Suivre »."
+        ],
+        "sources": [1, 2, 6]
+      },
+      {
+        "heading": "Supprimer un follower : seulement sur un compte privé",
+        "paragraphs": [
+          "L’aide « Supprimer un follower sur Instagram » commence par une condition : si votre compte est privé, vous pouvez supprimer des personnes de vos followers. Le parcours part de votre propre profil, pas de celui de l’autre personne. Sur ordinateur, le bouton s’appelle « Supprimer » ; dans l’application iPhone, la version anglaise décrit une croix à droite du follower, suivie d’une confirmation.",
+          "La page précise que la personne supprimée ne reçoit pas de message. Elle ne dit pas si elle peut vous suivre à nouveau. Le tableau des comptes privés permet seulement de déduire qu’un nouvel abonnement passerait par une demande que vous approuveriez ou non."
+        ],
+        "steps": [
+          "Ouvrez votre profil Instagram.",
+          "Ouvrez la liste « Followers » en haut du profil.",
+          "Choisissez « Supprimer » à droite du compte concerné, puis confirmez avec « Supprimer »."
+        ],
+        "sources": [3, 6]
+      },
+      {
+        "heading": "Bloquer : pas de notification non plus",
+        "paragraphs": [
+          "La page « Bloquer ou débloquer quelqu’un » l’écrit dès sa première ligne : les personnes ne sont pas averties quand vous les bloquez. La page « Que se passe-t-il quand vous bloquez quelqu’un » ajoute que leurs likes et commentaires sont retirés de vos publications, qu’elles ne peuvent plus vous mentionner ni vous identifier, et que vous ne pouvez plus leur écrire.",
+          "Pour les listes, l’aide sur la suppression d’un follower présente le blocage comme un moyen de faire cesser le suivi d’une personne. Le blocage est plus visible que les deux autres actions, puisque la personne perd l’accès à votre profil : la note de la page sur le désabonnement indique qu’elle ne peut plus voir vos photos ou vidéos ni rechercher votre compte. Si vous voulez seulement limiter ses interactions, lisez notre article sur la différence entre restreindre et bloquer."
+        ],
+        "sources": [2, 3, 4, 5]
+      },
+      {
+        "heading": "Pas de notification ne veut pas dire invisible",
+        "paragraphs": [
+          "Instagram n’envoie pas d’alerte, mais les listes restent consultables. Toute personne voit sa propre liste d’abonnés et son compteur. D’après le tableau officiel, les comptes publics que vous suivez et ceux qui vous suivent sont visibles par tout le monde sur Instagram et Threads. Quelqu’un qui vérifie ses abonnés à la main, compare deux exports de données ou utilise un outil de comparaison peut donc remarquer votre départ.",
+          "Les pages consultées ne disent pas si un nouvel abonnement après un désabonnement déclenche une notification. Ce qui est sûr, c’est que vous réapparaissez dans la liste d’abonnés de la personne, et qu’un compte privé reçoit une nouvelle demande à approuver. N’en déduisez pas qu’un aller-retour passe inaperçu."
+        ],
+        "sources": [6]
+      },
+      {
+        "heading": "Un exemple fictif",
+        "paragraphs": [
+          "Imaginons le compte privé atelier_lune. Sa propriétaire ne suit plus velo_martin, supprime le follower promo_bijoux_47 de ses abonnés et bloque profil_insistant. Aucun des trois comptes ne reçoit de notification d’Instagram.",
+          "Ensuite, chacun peut constater autre chose. velo_martin voit qu’atelier_lune n’est plus dans ses abonnés s’il consulte sa liste. promo_bijoux_47 ne voit plus les publications d’atelier_lune, puisque le compte est privé. profil_insistant ne trouve plus le profil en recherche. Ces comptes sont inventés ; l’exemple applique les pages d’aide citées, sans rapporter un essai sur un compte réel."
+        ],
+        "sources": [1, 3, 5, 6]
+      },
+      {
+        "heading": "Et avec UnfollowTracker ?",
+        "paragraphs": [
+          "Le bouton « Ne plus suivre » du panneau traite un seul compte à la fois, après votre confirmation. Il demande à Instagram, depuis votre session connectée, d’arrêter de suivre ce compte, et ne met le résultat à jour que si Instagram confirme que vous ne le suivez plus. L’extension n’envoie aucun message à la personne ; ce qu’elle voit ensuite est ce qu’Instagram montre après un désabonnement ordinaire.",
+          "L’extension n’a pas de commande pour supprimer un follower ou bloquer : utilisez les commandes d’Instagram décrites plus haut. Le scan compare vos abonnements et vos abonnés au moment où vous le lancez. Il ne vous avertit pas quand quelqu’un se désabonne de vous et ne tient pas d’historique : pour savoir qui ne vous suit plus, il faut comparer deux relevés faits à des dates différentes."
+        ],
+        "sources": [7, 8]
+      },
+      {
+        "heading": "Limites de cette réponse",
+        "paragraphs": [
+          "Les formulations viennent des pages d’aide telles qu’elles s’affichaient le 23 décembre 2026, et toutes les versions n’ont pas le même niveau de détail. Instagram peut modifier ses pages ou son application. Si votre écran ne correspond pas aux libellés cités, relisez l’aide officielle depuis votre appareil avant d’agir.",
+          "Avant de vous désabonner, vérifiez que le compte ne vous suit vraiment pas : un résultat ancien décrit une observation passée, et il arrive qu’une relation ait changé depuis le dernier scan complet."
+        ]
+      }
+    ],
+    "related": [
+      {
+        "label": "Qui s’est désabonné de moi sur Instagram ? Comment le savoir",
+        "route": "guides/unfollowers-vs-non-followers/"
+      },
+      {
+        "label": "Se désabonner ou supprimer un abonné : quelle différence ?",
+        "route": "blog/instagram-unfollow-vs-remove-follower/"
+      },
+      {
+        "label": "Restreindre ou bloquer sur Instagram",
+        "route": "blog/instagram-restrict-vs-block-followers/"
+      },
+      {
+        "label": "Qui peut voir mes abonnés Instagram ?",
+        "route": "blog/who-can-see-my-instagram-followers/"
+      }
+    ]
+  },
+  "en": {
+    "title": "Does Instagram notify when you unfollow someone or remove a follower?",
+    "description": "Unfollow, remove a follower or block: Instagram doesn’t notify the other person. What the official help says, and what they can still notice.",
+    "lead": "No. According to Instagram’s official help pages checked on December 23, 2026, people are not notified when you remove them as a follower or block them. For a plain unfollow, the iPhone version of the help page also says people won’t be notified. No notification doesn’t mean the change is invisible: the other person can still notice it in their own lists or on your profile.",
+    "sections": [
+      {
+        "heading": "The short answer, action by action",
+        "paragraphs": [
+          "Three actions often get mixed up. They change different lists, but according to the help pages checked in English and French, none of them sends a notification."
+        ],
+        "bullets": [
+          "Unfollow someone: they leave your following list. The iPhone App Help says “People won’t be notified when you unfollow them.”",
+          "Remove a follower: they leave your followers list. The help page says “they aren’t notified that you’ve removed them.” This option is described for private accounts.",
+          "Block someone: the help page says you can block someone “to get them to stop following you” and that “People aren’t notified when you block them.”"
+        ],
+        "sources": [1, 3, 4, 5]
+      },
+      {
+        "heading": "Unfollowing: what Instagram’s help says",
+        "paragraphs": [
+          "The “Unfollow someone on Instagram” page gives the same steps for computer and phone. On December 23, 2026, its iPhone version adds that once you’ve unfollowed someone, their profile says Follow instead of Following, and that people won’t be notified. The Computer Help version of the same page doesn’t mention notifications either way.",
+          "Unfollowing a private account has a consequence for you: Instagram’s public versus private table says only followers can see a private account’s photos and videos, and only approved people can follow it. To see their posts again, you would need to send a new request that they would have to accept."
+        ],
+        "steps": [
+          "Go to the profile of the person you want to unfollow.",
+          "Choose Following, then Unfollow to confirm.",
+          "Check that the profile button now says Follow."
+        ],
+        "sources": [1, 2, 6]
+      },
+      {
+        "heading": "Removing a follower: private accounts only",
+        "paragraphs": [
+          "The “Remove a follower on Instagram” page starts with a condition: if your account is set to private, you can remove people from your followers list. The steps start from your own profile, not the other person’s. On a computer the button is called Remove; in the iPhone app, you tap an X to the right of the follower, then Remove to confirm.",
+          "The page says the person isn’t notified. It doesn’t say whether they can follow you again. From the private account table, you can only infer that a new follow would go through a request that you approve or decline."
+        ],
+        "steps": [
+          "Open your Instagram profile.",
+          "Open Followers at the top of the profile.",
+          "Choose Remove (or the X in the iPhone app) next to the account, then confirm with Remove."
+        ],
+        "sources": [3, 6]
+      },
+      {
+        "heading": "Blocking: no notification either",
+        "paragraphs": [
+          "The “Block or unblock someone on Instagram” page says so in its first lines: people aren’t notified when you block them. The “What happens when you block someone” page adds that their likes and comments are removed from your posts, that they can’t mention or tag you, and that you can no longer message them.",
+          "As for the lists, the remove a follower page presents blocking as a way to get someone to stop following you. Blocking is more noticeable than the other two actions, because the person loses access to your profile: the note on the unfollow page says a blocked person can’t see your photos or videos or search for your account. If you only want to limit their interactions, read our article on restrict versus block."
+        ],
+        "sources": [2, 3, 4, 5]
+      },
+      {
+        "heading": "No notification doesn’t mean invisible",
+        "paragraphs": [
+          "Instagram sends no alert, but the lists can still be viewed. Everyone can see their own followers list and count. According to the official table, the public accounts you follow and that follow you are visible to anyone on Instagram and Threads. Someone who checks their followers by hand, compares two data exports or uses a comparison tool can notice that you left.",
+          "The pages checked don’t say whether following someone again after unfollowing sends them a notification. What is certain is that you reappear in their followers list, and a private account gets a new request to approve. Don’t assume an unfollow and follow back goes unnoticed."
+        ],
+        "sources": [6]
+      },
+      {
+        "heading": "A fictional example",
+        "paragraphs": [
+          "Picture the private account example_studio. Its owner unfollows example_cyclist, removes the follower promo_jewels_47 and blocks example_pushy. None of the three accounts gets a notification from Instagram.",
+          "Afterwards, each can notice something different. example_cyclist sees that example_studio is no longer in their followers if they look at the list. promo_jewels_47 can no longer see example_studio’s posts, since the account is private. example_pushy can no longer find the profile in search. These accounts are made up; the example applies the help pages cited, without reporting a test on a real account."
+        ],
+        "sources": [1, 3, 5, 6]
+      },
+      {
+        "heading": "What about UnfollowTracker?",
+        "paragraphs": [
+          "The panel’s Unfollow button handles one account at a time, after you confirm. It asks Instagram, from your signed-in session, to stop following that account, and only updates the result once Instagram confirms you no longer follow it. The extension sends nothing to the other person; what they see afterwards is what Instagram shows after an ordinary unfollow.",
+          "The extension has no command to remove a follower or block someone: use Instagram’s own controls described above. A scan compares your following and followers lists at the moment you run it. It doesn’t alert you when someone unfollows you and keeps no history: to find out who stopped following you, you need two snapshots taken at different dates."
+        ],
+        "sources": [7, 8]
+      },
+      {
+        "heading": "Limits of this answer",
+        "paragraphs": [
+          "The wording comes from the help pages as they appeared on December 23, 2026, and not every version has the same level of detail. Instagram can change its pages or its app. If your screen doesn’t match the labels quoted here, check the official help on your own device before acting.",
+          "Before unfollowing, make sure the account really doesn’t follow you: an old result describes a past observation, and a relationship may have changed since your last complete scan."
+        ]
+      }
+    ],
+    "related": [
+      {
+        "label": "Who unfollowed me on Instagram? How to find out",
+        "route": "guides/unfollowers-vs-non-followers/"
+      },
+      {
+        "label": "Unfollow or remove a follower: what’s the difference?",
+        "route": "blog/instagram-unfollow-vs-remove-follower/"
+      },
+      {
+        "label": "Restrict or block on Instagram",
+        "route": "blog/instagram-restrict-vs-block-followers/"
+      },
+      {
+        "label": "Who can see my Instagram followers?",
+        "route": "blog/who-can-see-my-instagram-followers/"
+      }
+    ]
+  }
+}
