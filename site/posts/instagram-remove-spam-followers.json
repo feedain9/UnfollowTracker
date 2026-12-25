@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "slug": "instagram-remove-spam-followers",
+  "intent": "supprimer les abonnés spam, bots ou faux abonnés sur Instagram avec le filtre officiel « Spam potentiel » : relire, confirmer ou supprimer, tout retirer, activer ou couper le filtre, et traiter un compte suspect hors de ce filtre",
+  "status": "published",
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "sources": [
+    {
+      "url": "https://help.instagram.com/340413218365867/?cms_platform=iphone-app",
+      "title": "Instagram Help Center — How to remove spam or bot followers on Instagram / Supprimer les followers spam ou bot sur Instagram (versions anglaise et française ; pages ordinateur, iPhone et Android identiques)",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://help.instagram.com/413012278753813/?cms_platform=www",
+      "title": "Instagram Help Center — Remove a follower on Instagram / Supprimer un follower sur Instagram (Computer Help et iPhone App Help, versions anglaise et française)",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://help.instagram.com/454180787965921/?cms_platform=www",
+      "title": "Instagram Help Center — Block or unblock someone on Instagram",
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "url": "https://github.com/feedain9/UnfollowTracker/blob/2be5ad27355fbd294bec2f5947120fec04289b71/src/scripts/content.js#L89-L121",
+      "title": "UnfollowTracker — lecture des deux listes et calcul des comptes qui ne suivent pas en retour",
+      "checkedAt": "2026-12-25"
+    }
+  ],
+  "fr": {
+    "title": "Comment supprimer les faux abonnés sur Instagram ? Le filtre « Spam potentiel »",
+    "description": "Pour supprimer les faux abonnés et les bots, Instagram propose le filtre « Spam potentiel » : relire, confirmer, tout supprimer ou couper le filtre.",
+    "lead": "Instagram propose un outil officiel pour cela : le filtre « Spam potentiel ». D’après l’aide Instagram consultée le 25 décembre 2026, les comptes susceptibles d’être du spam sont rangés dans une liste distincte de votre liste de followers et ne peuvent pas vous suivre sans votre confirmation. Ouvrez votre profil, touchez votre liste de followers, puis « Spam potentiel » : vous pouvez confirmer ou supprimer chaque compte, ou appuyer sur « Supprimer tou(te)s les followers spam ». Les comptes retirés ne sont pas prévenus. Pour un compte suspect qui n’a pas été filtré, il reste la suppression d’un follower ou le blocage.",
+    "sections": [
+      {
+        "heading": "Ce que fait le filtre « Spam potentiel »",
+        "paragraphs": [
+          "La page d’aide « Supprimer les followers spam ou bot sur Instagram » décrit trois choses : vous pouvez examiner et supprimer les spams et bots potentiels de votre liste de followers ; les comptes susceptibles d’être du spam sont filtrés dans une liste distincte de l’onglet Followers ; et ces comptes ne peuvent pas vous suivre sans avoir obtenu votre confirmation.",
+          "Autrement dit, un compte filtré n’est pas encore un abonné comme les autres : il attend votre décision, un peu comme une demande. C’est Instagram qui choisit quels comptes sont « susceptibles » d’être du spam. La page n’explique pas comment ce tri est fait, ni pourquoi un compte reçoit soudain beaucoup de nouveaux abonnés suspects. Nous ne l’inventerons pas ici.",
+          "Le mot « faux abonné » n’apparaît pas dans l’aide. Instagram parle de spam et de bots potentiels. Aucun outil ne peut prouver qu’un compte est faux : le filtre donne une présomption, et la décision finale vous revient."
+        ],
+        "sources": [1]
+      },
+      {
+        "heading": "Relire les comptes filtrés, un par un",
+        "paragraphs": [
+          "Commencez par regarder la liste avant de tout supprimer : un compte réel peut s’y trouver. L’aide décrit le parcours dans l’application ; la version « ordinateur » de la page reprend les mêmes étapes, formulées pour le téléphone."
+        ],
+        "steps": [
+          "Appuyez sur « Profil » ou sur votre photo de profil en bas à droite.",
+          "Appuyez sur votre liste de followers, puis sur « Spam potentiel ».",
+          "Pour chaque compte, appuyez sur « Confirmer » pour accepter la demande, ou sur « Supprimer » pour la refuser."
+        ],
+        "sources": [1]
+      },
+      {
+        "heading": "Supprimer tous les abonnés spam d’un coup",
+        "paragraphs": [
+          "C’est la seule suppression groupée qu’Instagram documente pour vos abonnés. Elle ne s’applique qu’aux comptes déjà rangés dans « Spam potentiel ». L’aide précise : « Nous ne leur indiquerons pas que vous les avez retirés de vos followers. »"
+        ],
+        "steps": [
+          "Ouvrez votre profil, puis votre liste de followers.",
+          "Appuyez sur « Spam potentiel ».",
+          "Appuyez sur « Supprimer tou(te)s les followers spam », puis sur « Supprimer » pour confirmer."
+        ],
+        "sources": [1]
+      },
+      {
+        "heading": "Activer ou couper le filtre",
+        "paragraphs": [
+          "Le filtre se règle dans les paramètres. Si vous le coupez, les comptes que le filtre aurait retenus ne sont plus mis de côté par lui ; l’aide ne détaille pas ce qu’ils deviennent ensuite, donc vérifiez votre liste après tout changement."
+        ],
+        "steps": [
+          "Ouvrez votre profil, puis appuyez sur « Menu » en haut à droite.",
+          "Appuyez sur « Paramètres et confidentialité », puis sur « Followers ».",
+          "Utilisez le bouton à côté de « Filtrer les followers spam » pour activer ou désactiver le filtre."
+        ],
+        "sources": [1]
+      },
+      {
+        "heading": "Un compte suspect qui n’a pas été filtré",
+        "paragraphs": [
+          "Certains comptes douteux passent le filtre et figurent déjà parmi vos abonnés. L’aide « Supprimer un follower » décrit alors une suppression compte par compte, avec une condition : votre compte doit être privé. Sur ordinateur, ouvrez votre profil, cliquez sur « Followers », puis sur « Supprimer » à droite du compte, et confirmez. Dans l’application iPhone, c’est une croix (X) à droite du follower, puis « Supprimer ». La personne ne reçoit pas de message.",
+          "La même page rappelle que vous pouvez aussi bloquer une personne pour qu’elle ne puisse plus vous suivre ; ce moyen n’est pas réservé aux comptes privés. La page sur le blocage indique que les personnes bloquées ne sont pas averties et que le blocage depuis l’application peut s’étendre à leurs autres comptes, existants ou futurs."
+        ],
+        "sources": [2, 3]
+      },
+      {
+        "heading": "Un exemple fictif",
+        "paragraphs": [
+          "Le compte privé jardin_de_lea voit arriver, en une soirée, des demandes de comptes aux noms comme promo_x8731 ou gagnant_cadeau_2027. Elle ouvre « Spam potentiel » et en compte une vingtaine. En parcourant la liste, elle reconnaît un seul nom : son cousin, qui vient de créer un compte sans photo. Elle appuie sur « Confirmer » pour lui, puis sur « Supprimer tou(te)s les followers spam » pour le reste.",
+          "Le lendemain, un compte qui envoie des liens publicitaires apparaît parmi ses abonnés sans être passé par le filtre. Comme son compte est privé, elle le supprime de ses followers ; s’il revient, elle le bloque. Ces comptes sont inventés : l’exemple applique les pages d’aide citées, sans rapporter un essai sur un compte réel."
+        ],
+        "sources": [1, 2, 3]
+      },
+      {
+        "heading": "Et UnfollowTracker dans tout ça ?",
+        "paragraphs": [
+          "UnfollowTracker ne détecte pas les faux abonnés et ne supprime aucun abonné. Le scan lit vos abonnements et vos abonnés tels qu’Instagram les renvoie, puis liste les comptes que vous suivez et qui ne vous suivent pas en retour. Un bot qui vous suit sans que vous le suiviez n’apparaît donc pas dans ce résultat.",
+          "Le résultat peut tout de même servir dans l’autre sens : si vous suivez des comptes inactifs ou douteux, ceux qui ne vous suivent pas apparaissent dans la liste, et vous pouvez décider compte par compte, avec le bouton « Ne plus suivre » qui demande une confirmation. Pour distinguer un compte silencieux d’un compte spam, lisez aussi notre article sur les abonnés fantômes."
+        ],
+        "sources": [4]
+      },
+      {
+        "heading": "Limites et précautions",
+        "paragraphs": [
+          "Méfiez-vous des applications qui promettent de « nettoyer » vos faux abonnés en masse ou de les détecter avec certitude : elles demandent souvent votre mot de passe et automatisent des actions qu’Instagram peut limiter. Le filtre officiel suffit pour les comptes qu’Instagram repère ; pour les autres, la décision manuelle reste la plus sûre.",
+          "Les libellés cités viennent des pages d’aide telles qu’elles s’affichaient le 25 décembre 2026. Instagram peut modifier son application ou ses pages, et le filtre peut ne pas être disponible partout de la même façon. Si votre écran diffère, relisez l’aide officielle depuis votre appareil avant d’agir."
+        ]
+      }
+    ],
+    "related": [
+      {
+        "label": "Qui ne me suit pas en retour sur Instagram ? 3 méthodes",
+        "route": "guides/non-followers/"
+      },
+      {
+        "label": "Abonné fantôme Instagram : c’est quoi et que peut-on vérifier ?",
+        "route": "blog/instagram-ghost-followers-meaning/"
+      },
+      {
+        "label": "Quand on supprime un follower sur Instagram, est-il notifié ?",
+        "route": "blog/instagram-unfollow-remove-follower-notification/"
+      },
+      {
+        "label": "Appli « unfollow » : la liste de contrôle avant d’installer",
+        "route": "blog/safe-instagram-unfollow-app-checklist/"
+      }
+    ]
+  },
+  "en": {
+    "title": "How to remove spam followers on Instagram (fake and bot followers)",
+    "description": "To remove spam, fake or bot followers, use Instagram’s Potential spam filter: review, confirm, remove them all, or turn the filter on or off.",
+    "lead": "Instagram has an official tool for this: the Potential spam filter. According to Instagram’s help page checked on December 25, 2026, accounts that are likely to be spam are filtered into a separate list in your Followers tab and can’t follow you without your confirmation. Go to your profile, tap your follower list, then Potential spam: you can confirm or delete each account, or tap Remove all spam followers. Removed accounts aren’t told. For a suspicious account that wasn’t filtered, you can still remove the follower or block it.",
+    "sections": [
+      {
+        "heading": "What the Potential spam filter does",
+        "paragraphs": [
+          "The help page “How to remove spam or bot followers on Instagram” says three things: you can review and remove potential spam and bot followers from your follower list; accounts that are likely to be spam are filtered to a separate list in your Followers tab; and those accounts can’t follow you without your confirmation.",
+          "In other words, a filtered account isn’t a regular follower yet: it waits for your decision, much like a request. Instagram decides which accounts are “likely” spam. The page doesn’t explain how that sorting works, or why an account might suddenly get a wave of suspicious new followers out of nowhere. We won’t make that up here.",
+          "The phrase “fake followers” doesn’t appear in the help page. Instagram talks about potential spam and bots. No tool can prove an account is fake: the filter gives a presumption, and the final call is yours."
+        ],
+        "sources": [1]
+      },
+      {
+        "heading": "Review filtered accounts one by one",
+        "paragraphs": [
+          "Look at the list before removing everything: a real person can end up there. The help page describes the steps in the app; the computer version of the page repeats the same phone-oriented steps."
+        ],
+        "steps": [
+          "Tap Profile or your profile picture in the bottom right.",
+          "Tap your follower list, then tap Potential spam.",
+          "For each account, tap Confirm to approve the request, or Delete to deny it."
+        ],
+        "sources": [1]
+      },
+      {
+        "heading": "Remove all spam followers at once",
+        "paragraphs": [
+          "This is the only bulk removal of followers that Instagram documents. It only applies to accounts already sorted into Potential spam. The help page says: “We won’t tell them that they’ve been removed from your followers.”"
+        ],
+        "steps": [
+          "Go to your profile and open your follower list.",
+          "Tap Potential spam.",
+          "Tap Remove all spam followers, then tap Remove to confirm."
+        ],
+        "sources": [1]
+      },
+      {
+        "heading": "Turn the spam follower filter on or off",
+        "paragraphs": [
+          "The filter is a setting. If you turn it off, the filter no longer sets those accounts aside; the help page doesn’t say what happens to them afterwards, so check your list after any change."
+        ],
+        "steps": [
+          "Go to your profile, then tap Menu in the top right.",
+          "Tap Settings and privacy, then Followers.",
+          "Use the toggle next to Filter spam followers to turn the filter on or off."
+        ],
+        "sources": [1]
+      },
+      {
+        "heading": "A suspicious account that wasn’t filtered",
+        "paragraphs": [
+          "Some dubious accounts get past the filter and are already among your followers. The “Remove a follower on Instagram” page then describes removing them one at a time, with one condition: your account must be set to private. On a computer, open your profile, click Followers, click Remove next to the account and confirm. In the iPhone app, tap the X to the right of the follower, then Remove. They aren’t notified.",
+          "The same page reminds you that you can also block someone to get them to stop following you; that option isn’t limited to private accounts. The blocking page says people aren’t notified when you block them, and that blocking from the app can extend to their other existing or future accounts."
+        ],
+        "sources": [2, 3]
+      },
+      {
+        "heading": "A fictional example",
+        "paragraphs": [
+          "The private account example_garden gets a burst of requests one evening from accounts named things like promo_x8731 and prize_winner_2027. Its owner opens Potential spam and counts about twenty. Scrolling through, she recognizes one name: her cousin, who just created an account with no photo. She taps Confirm for him, then Remove all spam followers for the rest.",
+          "The next day, an account posting ad links shows up among her followers without going through the filter. Since her account is private, she removes it as a follower; if it comes back, she blocks it. These accounts are made up: the example applies the help pages cited, without reporting a test on a real account."
+        ],
+        "sources": [1, 2, 3]
+      },
+      {
+        "heading": "Where UnfollowTracker fits",
+        "paragraphs": [
+          "UnfollowTracker doesn’t detect fake followers and doesn’t remove any follower. A scan reads your following and followers lists as Instagram returns them, then lists the accounts you follow that don’t follow you back. A bot that follows you without you following it back therefore doesn’t appear in that result.",
+          "The result can still help the other way round: if you follow inactive or dubious accounts, those that don’t follow you show up in the list, and you can decide one account at a time with the Unfollow button, which asks for confirmation. To tell a quiet account from a spam account, also read our article on ghost followers."
+        ],
+        "sources": [4]
+      },
+      {
+        "heading": "Limits and precautions",
+        "paragraphs": [
+          "Be wary of apps that promise to “clean” fake followers in bulk or detect them with certainty: they often ask for your password and automate actions that Instagram may limit. The official filter covers the accounts Instagram flags; for the rest, a manual decision is the safest.",
+          "The labels quoted come from the help pages as they appeared on December 25, 2026. Instagram can change its app or pages, and the filter may not be available the same way everywhere. If your screen looks different, check the official help on your own device before acting."
+        ]
+      }
+    ],
+    "related": [
+      {
+        "label": "How to see who doesn’t follow you back on Instagram",
+        "route": "guides/non-followers/"
+      },
+      {
+        "label": "Instagram ghost followers: what can you actually check?",
+        "route": "blog/instagram-ghost-followers-meaning/"
+      },
+      {
+        "label": "Does Instagram notify when you remove a follower?",
+        "route": "blog/instagram-unfollow-remove-follower-notification/"
+      },
+      {
+        "label": "Unfollow apps: a checklist before you install",
+        "route": "blog/safe-instagram-unfollow-app-checklist/"
+      }
+    ]
+  }
+}
