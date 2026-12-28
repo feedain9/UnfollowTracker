@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "slug": "instagram-insights-follower-growth",
+  "intent": "voir les statistiques de ses abonnés Instagram et l’évolution de leur nombre (statistiques, compte public, 90 jours, croissance), savoir qu’elles ne donnent pas les noms des désabonnés et suivre son compteur au-delà de 90 jours",
+  "status": "published",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "sources": [
+    {
+      "url": "https://help.instagram.com/788388387972460/?cms_platform=www",
+      "title": "Instagram Help Center — About Instagram insights / À propos des statistiques Instagram (versions anglaise et française, Aide ordinateur)",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "url": "https://help.instagram.com/1533933820244654/?cms_platform=www",
+      "title": "Instagram Help Center — View account and content insights on Instagram / Consulter les statistiques relatives au compte et au contenu sur Instagram (versions anglaise et française)",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "url": "https://github.com/feedain9/UnfollowTracker/blob/ef5efd6902c80219949830b7b9455b54000d0895/src/scripts/background.js#L67-L76",
+      "title": "UnfollowTracker — enregistrement d’un scan complet : un seul résultat par compte Instagram, remplacé par le scan complet suivant",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "url": "https://github.com/feedain9/UnfollowTracker/blob/ef5efd6902c80219949830b7b9455b54000d0895/src/scripts/popup.js#L404-L421",
+      "title": "UnfollowTracker — compteurs du panneau (profils lus pendant le scan) et date du dernier scan complet",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "url": "https://github.com/feedain9/UnfollowTracker/blob/ef5efd6902c80219949830b7b9455b54000d0895/src/scripts/popup.js#L661-L673",
+      "title": "UnfollowTracker — champs du fichier JSON exporté",
+      "checkedAt": "2026-12-28"
+    }
+  ],
+  "fr": {
+    "title": "Statistique Instagram abonnés : voir l’évolution de vos followers",
+    "description": "Les statistiques Instagram montrent la croissance de vos abonnés sur 90 jours maximum, pour un compte public. Elles donnent des chiffres, pas de noms.",
+    "lead": "Pour voir l’évolution de vos abonnés, utilisez les statistiques intégrées à Instagram. Elles sont gratuites et réservées aux comptes publics, personnels ou professionnels. À partir de 100 followers, la rubrique « Total des followers » indique la croissance, c’est-à-dire le nombre d’abonnés gagnés ou perdus, sur une période comprise dans les 90 derniers jours. Sur instagram.com, ouvrez « Tableau de bord » dans le menu de gauche. Ces statistiques donnent des chiffres agrégés : les pages d’aide consultées le 28 décembre 2026 ne décrivent aucune liste nominative des personnes qui se sont désabonnées. Pour une évolution plus longue ou pour savoir qui est parti, il faut garder vos propres relevés datés.",
+    "sections": [
+      {
+        "heading": "Ce que les statistiques Instagram disent de vos abonnés",
+        "paragraphs": [
+          "D’après la page « À propos des statistiques Instagram », un compte public peut utiliser des statistiques gratuites pour suivre les tendances générales parmi ses followers et les performances de son contenu. Dans l’application, l’aperçu comprend les vues, les interactions, les nouveaux followers et le contenu partagé.",
+          "La rubrique qui répond à la question « combien d’abonnés ai-je gagnés ou perdus ? » s’appelle « Total des followers ». Instagram l’affiche dès que vous avez au moins 100 followers. Elle regroupe quatre éléments :"
+        ],
+        "bullets": [
+          "la croissance : nombre d’abonné·es gagné·es ou perdu·es ;",
+          "les principaux lieux de vos followers ;",
+          "leur tranche d’âge ;",
+          "les moments où ils sont le plus actifs sur Instagram."
+        ],
+        "sources": [1]
+      },
+      {
+        "heading": "Qui peut voir ces statistiques ?",
+        "paragraphs": [
+          "La page « Consulter les statistiques relatives au compte et au contenu » est claire : il faut un compte public, personnel ou professionnel. Un compte personnel public y a donc accès ; passer en compte professionnel n’est pas une condition.",
+          "Un compte privé, en revanche, n’a pas de statistiques. L’aide précise que si vous revenez à un compte privé, vous perdez l’accès aux statistiques, et que vous pouvez récupérer les données antérieures en repassant public dans les 90 jours. Si vous venez de rendre votre compte public, les statistiques passées peuvent aussi manquer.",
+          "Sous 100 followers, la rubrique « Total des followers » n’est pas proposée. Les données démographiques demandent, elles, une période prédéfinie et plus de 100 comptes touchés ou ayant interagi ; si la période « 7 derniers jours » ne les affiche pas, Instagram conseille d’essayer une période plus longue."
+        ],
+        "sources": [2, 1]
+      },
+      {
+        "heading": "Voir l’évolution de vos abonnés sur ordinateur",
+        "paragraphs": [
+          "Voici le parcours décrit par l’aide Instagram pour instagram.com. Les intitulés peuvent varier légèrement selon votre type de compte."
+        ],
+        "steps": [
+          "Sélectionnez « Tableau de bord » dans le menu de gauche.",
+          "Compte professionnel : sélectionnez « Statistiques » sous « Pour les professionnels ». Compte personnel : sélectionnez « Votre tableau de bord » sous « Vos statistiques et outils ».",
+          "Dans le menu déroulant « Statistiques », choisissez « Compte ».",
+          "Ouvrez le menu déroulant de la période : 7, 14, 30 ou 90 derniers jours, ou une période personnalisée.",
+          "Pour une période personnalisée, choisissez une date de début et une date de fin dans le calendrier : elles doivent être espacées d’au moins un jour et rester dans les 90 derniers jours."
+        ],
+        "sources": [2]
+      },
+      {
+        "heading": "Et dans l’application ?",
+        "paragraphs": [
+          "Dans l’application Instagram, l’aide décrit un aperçu des statistiques avec les nouveaux followers. Appuyez sur une statistique pour voir le détail, sur le symbole (i) en haut à droite pour lire la définition de chaque indicateur, et sur le menu déroulant en haut de l’écran pour choisir une période prédéfinie ou personnalisée dans les 90 derniers jours.",
+          "La définition affichée derrière le (i) est la référence pour votre compte : certains indicateurs sont présentés par Instagram comme des estimations en cours de développement, et leur nom peut changer."
+        ],
+        "sources": [1, 2]
+      },
+      {
+        "heading": "Les statistiques ne donnent pas les noms des désabonnés",
+        "paragraphs": [
+          "La croissance est un nombre. Aucune des deux pages d’aide consultées ne décrit une liste des comptes qui se sont désabonnés, ni pour un compte personnel, ni pour un compte professionnel. Passer en compte professionnel pour « voir qui s’est désabonné » ne repose donc sur aucune fonction documentée.",
+          "Un nombre d’abonnés perdus ne signifie pas non plus que des personnes ont toutes cliqué sur « Ne plus suivre ». Un abonné peut avoir été retiré par vous, filtré comme spam ou retiré par Instagram ; ces causes sont détaillées dans l’article sur la baisse du nombre d’abonnés, lié en bas de page.",
+          "Pour mettre des noms derrière une baisse, il faut comparer deux listes de followers relevées à deux dates. C’est la méthode expliquée dans le guide « Qui s’est désabonné de moi sur Instagram ? »."
+        ],
+        "sources": [1, 2]
+      },
+      {
+        "heading": "Un exemple fictif : un compte public de 1 240 abonnés",
+        "paragraphs": [
+          "Camille gère un compte personnel public fictif, « atelier.lune », qui compte 1 240 followers. Sur instagram.com, elle ouvre son tableau de bord, choisit « Compte » puis « 30 derniers jours ». La croissance indique qu’elle a perdu quelques abonnés sur la période.",
+          "Elle veut savoir qui. Les statistiques ne le disent pas. Elle lance alors un scan UnfollowTracker : le panneau affiche 11 comptes qu’elle suit et qui ne la suivent pas en retour. Certains font peut-être partie des abonnés perdus ; d’autres ne l’ont peut-être jamais suivie. Le scan observe l’état actuel des listes, pas un historique.",
+          "Pour la suite, Camille note le 1er de chaque mois, dans un tableur, la date, le nombre de followers affiché sur son profil et la croissance des 30 derniers jours. Au bout de six mois, elle a une courbe que les statistiques, limitées à 90 jours, ne lui auraient pas montrée en entier."
+        ]
+      },
+      {
+        "heading": "Suivre l’évolution au-delà de 90 jours",
+        "paragraphs": [
+          "Les statistiques s’arrêtent aux 90 derniers jours. Pour un historique plus long, le plus simple reste un relevé manuel à date fixe : une ligne par mois, avec la date, le nombre de followers et, si vous le voulez, la croissance indiquée par Instagram sur la période. Consultez le compteur toujours au même endroit, car le chiffre du profil et les profils réellement chargés dans une liste peuvent différer.",
+          "UnfollowTracker n’est pas un outil d’historique. Il enregistre un seul résultat complet par compte Instagram, remplacé par le scan complet suivant. Les compteurs « Abonnés » et « Abonnements » du panneau comptent les profils lus pendant ce scan, avec la date du dernier scan complet. Vous pouvez reporter ces chiffres et cette date dans votre tableur.",
+          "Le fichier JSON exporté contient la date d’export, la date du scan, le compte et la liste des comptes non réciproques avec leur nombre. Il ne contient pas la liste complète de vos abonnés : pour comparer deux listes de followers, utilisez l’export officiel de vos informations Instagram et la méthode du tableur décrite dans l’article lié en bas de page."
+        ],
+        "sources": [2, 3, 4, 5]
+      },
+      {
+        "heading": "Les limites à garder en tête",
+        "bullets": [
+          "Compte privé : pas de statistiques ; repasser public dans les 90 jours permet de récupérer les données antérieures.",
+          "Moins de 100 followers : pas de rubrique « Total des followers ».",
+          "Période : 90 jours au maximum, avec des périodes prédéfinies ou personnalisées.",
+          "Chiffres seulement : aucune liste nominative des désabonnés dans les pages d’aide consultées.",
+          "Indicateurs estimés : Instagram signale que certains sont en cours de développement ; leur définition peut changer."
+        ],
+        "paragraphs": [
+          "Méfiez-vous des services qui promettent l’historique complet de vos abonnés ou la liste de vos désabonnés sans relevé antérieur : sans liste datée d’avant, personne ne peut reconstituer qui vous suivait."
+        ],
+        "sources": [1, 2]
+      }
+    ],
+    "related": [
+      { "label": "Qui s’est désabonné de moi sur Instagram ? Comment le savoir", "route": "guides/unfollowers-vs-non-followers/" },
+      { "label": "Pourquoi mon nombre d’abonnés baisse sur Instagram ?", "route": "blog/instagram-follower-count-wrong/" },
+      { "label": "Comparer deux listes d’abonnés dans un tableur", "route": "blog/compare-instagram-lists-excel/" }
+    ]
+  },
+  "en": {
+    "title": "Instagram insights followers: how to see your follower growth",
+    "description": "Instagram insights show your follower growth for up to 90 days on a public account. They give numbers, not the names of people who unfollowed.",
+    "lead": "To see how your follower count changes, use Instagram’s built-in insights. They are free and available to public accounts, personal or professional. Once you have at least 100 followers, the “Total followers” section shows Growth, the number of followers you’ve gained or lost, for any timeframe within the past 90 days. On instagram.com, select Dashboard from the left-hand menu. Insights are aggregate numbers: the help pages checked on 28 December 2026 describe no list of the people who unfollowed you. For a longer history, or to find out who left, you need your own dated records.",
+    "sections": [
+      {
+        "heading": "What Instagram insights tell you about your followers",
+        "paragraphs": [
+          "According to the “About Instagram insights” page, a public account can use free insights to learn about overall trends across its followers and how its content performs. In the app, the overview includes Views, Interactions, New followers and Content you shared.",
+          "The section that answers “how many followers did I gain or lose?” is called Total followers. Instagram shows it once you have at least 100 followers. It includes four things:"
+        ],
+        "bullets": [
+          "Growth: the number of followers you’ve gained or lost;",
+          "top locations of your followers;",
+          "their age range;",
+          "the times they’re most active on Instagram."
+        ],
+        "sources": [1]
+      },
+      {
+        "heading": "Who can see these insights?",
+        "paragraphs": [
+          "The “View account and content insights on Instagram” page is explicit: you need a public account, personal or professional. A public personal account has access, so switching to a professional account is not a requirement.",
+          "A private account has no insights. The help page says that if you switch back to private, you lose access to insights, and that you can regain past insights data if you switch back to public within 90 days. If you’ve only just made your account public, past insights may also be missing.",
+          "Below 100 followers, the Total followers section isn’t offered. Audience demographics need a preset timeframe and more than 100 accounts reached or engaged; if Last 7 days doesn’t show them, Instagram suggests trying a longer preset timeframe."
+        ],
+        "sources": [2, 1]
+      },
+      {
+        "heading": "See your follower growth on a computer",
+        "paragraphs": [
+          "This is the path Instagram’s help describes for instagram.com. Labels may differ slightly depending on your account type."
+        ],
+        "steps": [
+          "Select Dashboard from the left-hand menu.",
+          "Professional account: select Insights below For professionals. Personal account: select Your dashboard below Your insights and tools.",
+          "From the Insights dropdown menu, select Account.",
+          "Open the date range dropdown: last 7, 14, 30 or 90 days, or a custom timeframe.",
+          "For a custom timeframe, pick a start and end date in the calendar: they must be at least one day apart and fall within the past 90 days."
+        ],
+        "sources": [2]
+      },
+      {
+        "heading": "What about the app?",
+        "paragraphs": [
+          "In the Instagram app, the help page describes an insights overview that includes New followers. Tap an insight for more detailed metrics, tap the (i) in the top right corner to read each metric’s definition, and use the dropdown at the top of the screen to choose a preset or custom timeframe within the past 90 days.",
+          "The definition behind the (i) is the reference for your account: Instagram describes some metrics as estimated and in development, and their names may change."
+        ],
+        "sources": [1, 2]
+      },
+      {
+        "heading": "Insights don’t name the people who unfollowed you",
+        "paragraphs": [
+          "Growth is a number. Neither help page we checked describes a list of accounts that unfollowed you, whether on a personal or a professional account. Switching to a business account to “see who unfollowed me” relies on no documented feature.",
+          "A number of lost followers doesn’t mean that everyone clicked Unfollow either. A follower may have been removed by you, filtered as spam, or removed by Instagram; those causes are covered in the article on follower count drops linked below.",
+          "To put names behind a drop, you need to compare two follower lists taken on two dates. That method is explained in the guide “How to see who unfollowed you on Instagram”."
+        ],
+        "sources": [1, 2]
+      },
+      {
+        "heading": "A fictional example: a public account with 1,240 followers",
+        "paragraphs": [
+          "Sam runs a fictional public personal account, “atelier.lune”, with 1,240 followers. On instagram.com, Sam opens the dashboard, selects Account, then Last 30 days. Growth shows that the account lost a few followers over that period.",
+          "Sam wants to know who. Insights don’t say. Sam then runs an UnfollowTracker scan: the panel shows 11 accounts Sam follows that don’t follow back. Some of them may be among the lost followers; others may never have followed Sam at all. The scan observes the current state of the lists, not a history.",
+          "From then on, on the 1st of each month, Sam writes down in a spreadsheet the date, the follower count shown on the profile, and the Growth figure for the last 30 days. Six months later, Sam has a curve that insights, limited to 90 days, couldn’t have shown in full."
+        ]
+      },
+      {
+        "heading": "Track your follower count beyond 90 days",
+        "paragraphs": [
+          "Insights stop at the past 90 days. For a longer history, the simplest option is a manual record on a fixed date: one row per month, with the date, your follower count and, if you like, the Growth figure Instagram shows for the period. Always read the count in the same place, since the number on your profile and the profiles actually loaded in a list can differ.",
+          "UnfollowTracker isn’t a history tool. It saves one complete result per Instagram account, replaced by the next complete scan. The panel’s Followers and Following counters count the profiles read during that scan, next to the date of the last complete scan. You can copy those numbers and that date into your spreadsheet.",
+          "The exported JSON file contains the export date, the scan date, the account and the list of non-reciprocal accounts with their count. It doesn’t contain your full follower list: to compare two follower lists, use Instagram’s official download of your information and the spreadsheet method in the article linked below."
+        ],
+        "sources": [2, 3, 4, 5]
+      },
+      {
+        "heading": "Limits to keep in mind",
+        "bullets": [
+          "Private account: no insights; switching back to public within 90 days restores past data.",
+          "Fewer than 100 followers: no Total followers section.",
+          "Timeframe: 90 days at most, preset or custom.",
+          "Numbers only: no list of who unfollowed you in the help pages we checked.",
+          "Estimated metrics: Instagram says some are in development; definitions may change."
+        ],
+        "paragraphs": [
+          "Be wary of services promising your full follower history or a list of unfollowers without an earlier record: without a dated list from before, nobody can reconstruct who used to follow you."
+        ],
+        "sources": [1, 2]
+      }
+    ],
+    "related": [
+      { "label": "How to see who unfollowed you on Instagram", "route": "guides/unfollowers-vs-non-followers/" },
+      { "label": "Why is my Instagram follower count wrong?", "route": "blog/instagram-follower-count-wrong/" },
+      { "label": "Compare two follower lists in a spreadsheet", "route": "blog/compare-instagram-lists-excel/" }
+    ]
+  }
+}
