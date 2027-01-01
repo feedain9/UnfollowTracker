@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "slug": "instagram-unfollowing-on-its-own",
+  "intent": "comprendre pourquoi Instagram semble se désabonner tout seul de comptes ou faire suivre des comptes jamais choisis, avec les seules causes documentées (comptes désactivés retirés, activité non authentique, applications tierces connectées, compte compromis) et les vérifications à faire",
+  "status": "published",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "sources": [
+    {
+      "url": "https://help.instagram.com/572730176521116/?cms_platform=www",
+      "title": "Instagram Help Center — Changes to your likes, follows or comments on Instagram / Modification du nombre de mentions J’aime, d’abonnements ou de commentaires (versions anglaise et française)",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "url": "https://help.instagram.com/263751177667145/?cms_platform=www",
+      "title": "Instagram Help Center — Avoid apps that offer likes and followers on Instagram",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "url": "https://help.instagram.com/1144624522593085/?cms_platform=www",
+      "title": "Instagram Help Center — Manage the privacy settings for apps and websites that you’ve logged into or connected on Instagram / Gérer les paramètres de confidentialité des applications et des sites Web (Computer Help, versions anglaise et française)",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "url": "https://help.instagram.com/149494825257596/?cms_platform=www",
+      "title": "Instagram Help Center — How to recover and secure a hacked Instagram profile",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "url": "https://help.instagram.com/369001149843369/?cms_platform=www",
+      "title": "Instagram Help Center — Secure your Instagram account",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/feedain9/UnfollowTracker/blob/bc17d2a85addab289c3582e8c0519e3eb5989f09/src/scripts/content.js#L89-L121",
+      "title": "UnfollowTracker — lecture des deux listes et comparaison des identifiants au moment du scan",
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "url": "https://github.com/feedain9/UnfollowTracker/blob/bc17d2a85addab289c3582e8c0519e3eb5989f09/src/scripts/content.js#L263-L296",
+      "title": "UnfollowTracker — désabonnement individuel, uniquement sur demande et confirmé par Instagram",
+      "checkedAt": "2027-01-01"
+    }
+  ],
+  "fr": {
+    "title": "Pourquoi Instagram me désabonne tout seul ? Les causes documentées",
+    "description": "Comptes disparus de vos abonnements ou suivis jamais choisis : ce que dit l’aide Instagram, les vérifications à faire et ce qu’elle ne documente pas.",
+    "lead": "Instagram ne décrit nulle part une fonction qui vous désabonnerait de comptes au hasard. Son aide documente trois explications, vérifiées le 1er janvier 2027 : Instagram supprime régulièrement les comptes désactivés et l’activité non authentique, ce qui modifie vos listes ; une application tierce à laquelle vous avez donné accès peut agir sur votre compte ; quelqu’un peut s’être connecté à votre place. Si des comptes que vous n’avez jamais choisis apparaissent dans vos abonnements, traitez d’abord la piste de la sécurité.",
+    "sections": [
+      {
+        "heading": "Ce que dit l’aide Instagram",
+        "paragraphs": [
+          "La page « Pourquoi est-ce que je vois une modification du nombre de mes mentions J’aime, de mes abonnements ou de mes commentaires ? » donne deux raisons. D’abord, des applications extérieures à Instagram génèrent des mentions J’aime, des commentaires et des suivis automatiques ; quand ces comptes sont découverts, leur activité est supprimée. Ensuite, Instagram écrit : « Nous supprimons régulièrement les comptes désactivés ». Le nombre total de vos followers et le nombre de comptes que vous suivez peuvent donc changer, « même sur une courte période ».",
+          "Autrement dit, un compte peut quitter vos abonnements sans que vous ayez touché au bouton « Suivi(e) » : il n’existe plus sous une forme visible, ou les suivis qu’il avait obtenus ont été retirés. La page ne précise pas si ce retrait touche aussi un compte que son propriétaire a désactivé temporairement, ni combien de temps il prend. N’en déduisez donc pas de règle plus précise que ce qu’elle écrit."
+        ],
+        "sources": [1]
+      },
+      {
+        "heading": "Une application connectée peut agir à votre place",
+        "paragraphs": [
+          "L’aide « Éviter les applications qui proposent des mentions J’aime et des followers » est nette : si vous donnez à une application vos identifiants, par un jeton d’accès ou en saisissant votre nom d’utilisateur et votre mot de passe, elle peut obtenir un accès complet à votre compte. Elle peut alors lire vos messages et publier du spam. Instagram ajoute qu’il peut retirer l’engagement généré par ces services, et que les comptes qui continuent à les utiliser peuvent voir certaines fonctions limitées.",
+          "Une application « d’abonnés gratuits », un outil de « suivi pour suivi » ou un ancien service de statistiques auquel vous avez donné votre mot de passe fait donc partie des premiers suspects quand des abonnements changent sans vous. La page sur les applications et sites connectés rappelle aussi qu’une application active, utilisée dans les 90 derniers jours, peut accéder à tout moment aux informations que vous avez partagées avec elle, et que la retirer n’efface pas ce qu’elle a déjà stocké."
+        ],
+        "steps": [
+          "Sur ordinateur, cliquez sur « Plus » en bas à gauche, puis sur « Paramètres ».",
+          "Sous « Votre application et vos contenus multimédias », cliquez sur « Autorisations sites Web ».",
+          "Cliquez sur « Applications et sites Web », puis sur « Actif ».",
+          "Cliquez sur « Supprimer » à côté de toute application que vous ne reconnaissez pas ou n’utilisez plus."
+        ],
+        "sources": [2, 3]
+      },
+      {
+        "heading": "Des comptes suivis que vous n’avez jamais choisis",
+        "paragraphs": [
+          "Voir apparaître des abonnements inconnus, ou des demandes de suivi envoyées sans vous, est un signal plus sérieux qu’un compte disparu. Les deux causes documentées sont les mêmes : une application qui dispose d’un accès complet, ou une personne qui s’est connectée à votre compte. L’aide sur les comptes piratés recommande, si vous pouvez encore vous connecter, de changer votre mot de passe, d’activer l’authentification à deux facteurs, de vérifier l’adresse e-mail et le numéro de téléphone du compte, de retirer dans l’Espace comptes les comptes liés que vous ne reconnaissez pas, et de révoquer l’accès des applications tierces suspectes.",
+          "Si vous ne pouvez plus vous connecter, ou si votre adresse e-mail a été changée, la même page renvoie vers instagram.com/hacked. La page « Sécuriser votre compte » ajoute qu’une personne qui lit vos e-mails peut probablement accéder aussi à votre compte Instagram : sécurisez aussi votre messagerie."
+        ],
+        "steps": [
+          "Changez votre mot de passe Instagram pour un mot de passe unique.",
+          "Activez l’authentification à deux facteurs.",
+          "Vérifiez l’e-mail et le numéro de téléphone enregistrés, puis les comptes liés dans l’Espace comptes.",
+          "Révoquez les applications tierces suspectes avec le parcours ci-dessus.",
+          "Relisez ensuite vos abonnements et désabonnez-vous à la main des comptes que vous n’avez pas choisis."
+        ],
+        "sources": [4, 5]
+      },
+      {
+        "heading": "Ce que l’aide ne documente pas",
+        "paragraphs": [
+          "Les pages consultées ne parlent ni d’un « bug » qui désabonnerait des comptes au hasard, ni d’un désabonnement automatique des comptes inactifs, ni d’un nettoyage qui viserait une personne en particulier. Des témoignages circulent sur les forums, mais ils ne disent pas quelle cause s’appliquait à chaque fois. Si un seul compte disparaît à répétition de vos abonnements, regardez d’abord son profil : existe-t-il encore, et le bouton affiche-t-il « Suivre » ? Un compte qui n’apparaît plus du tout peut aussi avoir été désactivé par son propriétaire ; l’aide ne permet pas de distinguer ce cas d’un blocage depuis votre écran.",
+          "Si aucune cause documentée ne correspond, signalez le problème à Instagram depuis l’application plutôt que d’essayer des astuces : aucune manipulation ne force Instagram à rétablir un abonnement."
+        ]
+      },
+      {
+        "heading": "Un exemple fictif",
+        "paragraphs": [
+          "Imaginons le compte cuisine_de_lea. En janvier, sa propriétaire remarque que le compte recettes_express a disparu de ses abonnements et que trois boutiques inconnues y sont apparues. Elle ouvre le profil de recettes_express : il est introuvable. Cela correspond à un compte désactivé ou retiré, pas à une action de sa part.",
+          "Les trois boutiques, elles, n’ont rien à voir avec Instagram qui « nettoie ». Dans « Applications et sites Web », elle retrouve un service d’abonnés gratuits auquel elle avait donné son mot de passe des mois plus tôt. Elle le supprime, change son mot de passe, active l’authentification à deux facteurs, puis se désabonne des trois boutiques une par une. Ces comptes sont inventés ; l’exemple applique les pages d’aide citées, sans rapporter un essai sur un compte réel."
+        ],
+        "sources": [1, 2, 3, 4]
+      },
+      {
+        "heading": "Et avec UnfollowTracker ?",
+        "paragraphs": [
+          "L’extension ne se désabonne jamais de rien d’elle-même. Le bouton « Ne plus suivre » du panneau traite un seul compte, après votre confirmation, et seulement s’il figure dans le dernier scan complet ; le résultat n’est mis à jour que si Instagram confirme que vous ne suivez plus ce compte. Il n’y a ni action programmée, ni désabonnement en masse.",
+          "Le scan lit vos abonnements et vos abonnés au moment où vous le lancez, puis compare les identifiants. Il ne tient pas d’historique et ne peut donc pas dire quel compte a disparu depuis la semaine dernière. Pour repérer un départ, gardez un export JSON des résultats ou comparez deux exports de données Instagram faits à des dates différentes. Notre guide sur les désabonnements et les non-réciproques détaille ces méthodes."
+        ],
+        "sources": [6, 7]
+      },
+      {
+        "heading": "Limites de cette réponse",
+        "paragraphs": [
+          "Les explications viennent des pages d’aide telles qu’elles s’affichaient le 1er janvier 2027. Instagram peut modifier ses pages, ses libellés ou ses pratiques de suppression, et les menus diffèrent un peu entre ordinateur et application. Si votre écran ne correspond pas aux libellés cités, relisez l’aide depuis votre appareil.",
+          "Cet article ne peut pas établir pourquoi un compte précis a quitté vos abonnements : il indique les causes documentées à vérifier, dans l’ordre où elles sont utiles."
+        ]
+      }
+    ],
+    "related": [
+      {
+        "label": "Qui s’est désabonné de moi sur Instagram ? Comment le savoir",
+        "route": "guides/unfollowers-vs-non-followers/"
+      },
+      {
+        "label": "Pourquoi mon nombre d’abonnés baisse sur Instagram ?",
+        "route": "blog/instagram-follower-count-wrong/"
+      },
+      {
+        "label": "Application unfollow Instagram : que vérifier avant d’installer ?",
+        "route": "blog/safe-instagram-unfollow-app-checklist/"
+      }
+    ]
+  },
+  "en": {
+    "title": "Why does my Instagram unfollow people on its own?",
+    "description": "Accounts vanishing from your following list, or follows you never made: what Instagram’s help says, what to check, and what it doesn’t document.",
+    "lead": "Instagram doesn’t describe any feature that unfollows accounts for you at random. Its help pages, checked on January 1, 2027, document three explanations: Instagram routinely removes disabled accounts and inauthentic activity, which changes your lists; a third-party app you gave access to can act on your account; or someone else has logged in. If accounts you never chose show up in your following list, deal with security first.",
+    "sections": [
+      {
+        "heading": "What Instagram’s help says",
+        "paragraphs": [
+          "The “Changes to your likes, follows or comments on Instagram” page gives two reasons. First, non-Instagram apps create automated likes, comments and follows; when those accounts are discovered, their activity is removed. Second, Instagram writes: “We routinely remove disabled accounts to keep Instagram safe.” As a result, your follower count and the number of accounts you follow “may change, even within a short time.”",
+          "In other words, an account can leave your following list without you ever tapping Following: it no longer exists in visible form, or the follows it generated were removed. The page doesn’t say whether this also applies to an account its owner temporarily deactivated, or how long removal takes. Don’t read a more precise rule into it than it states."
+        ],
+        "sources": [1]
+      },
+      {
+        "heading": "A connected app can act for you",
+        "paragraphs": [
+          "The “Avoid apps that offer likes and followers on Instagram” page is clear: if you give an app your login information, whether with an access token or your username and password, it can gain complete access to your account. It can then see your personal messages and post spam. Instagram adds that it may remove engagement those services generated, and that accounts that keep using them may find parts of their account limited.",
+          "A free-followers app, a follow-for-follow tool or an old analytics service you once gave your password to is therefore a prime suspect when your follows change without you. The connected apps page also notes that an active app, used within the last 90 days, can access the information you shared with it at any time, and that removing it doesn’t erase what it already stored."
+        ],
+        "steps": [
+          "On a computer, click More in the bottom left, then Settings.",
+          "Below Your app and media, click Website permissions.",
+          "Click Apps and Websites, then Active.",
+          "Click Remove next to any app you don’t recognize or no longer use."
+        ],
+        "sources": [2, 3]
+      },
+      {
+        "heading": "Following people you never followed",
+        "paragraphs": [
+          "Unknown accounts appearing in your following list, or follow requests sent without you, are a more serious sign than an account disappearing. The documented causes are the same: an app with complete access, or someone who logged into your account. If you can still log in, the hacked account page recommends changing your password, turning on two-factor authentication, checking that the email and phone number on the account are correct, removing linked accounts you don’t recognize in Accounts Center, and revoking access for suspicious third-party apps.",
+          "If you can’t log in, or your email address was changed, the same page points to instagram.com/hacked. The “Secure your Instagram account” page adds that anyone who can read your email can probably access your Instagram account too, so secure your email as well."
+        ],
+        "steps": [
+          "Change your Instagram password to a unique one.",
+          "Turn on two-factor authentication.",
+          "Check the email and phone number on the account, then the linked accounts in Accounts Center.",
+          "Revoke suspicious third-party apps using the steps above.",
+          "Then review your following list and unfollow, by hand, the accounts you didn’t choose."
+        ],
+        "sources": [4, 5]
+      },
+      {
+        "heading": "What the help pages don’t document",
+        "paragraphs": [
+          "The pages checked mention no “bug” that unfollows accounts at random, no automatic unfollowing of inactive accounts, and no cleanup aimed at one particular person. Forum threads describe the symptom, but they don’t establish which cause applied each time. If one account keeps disappearing from your following list, start with its profile: does it still exist, and does the button say Follow? An account that no longer shows up at all may also have been deactivated by its owner; from your screen, the help pages give no way to tell that apart from a block.",
+          "If no documented cause fits, report the problem to Instagram from the app rather than trying tricks: no workaround forces Instagram to restore a follow."
+        ]
+      },
+      {
+        "heading": "A fictional example",
+        "paragraphs": [
+          "Picture the account example_kitchen. In January, its owner notices that example_recipes has disappeared from their following list and that three unknown shops have appeared in it. They open example_recipes’ profile: it can’t be found. That fits a disabled or removed account, not anything they did.",
+          "The three shops have nothing to do with Instagram cleaning up. Under Apps and Websites, the owner finds a free-followers service they gave their password to months earlier. They remove it, change their password, turn on two-factor authentication, then unfollow the three shops one at a time. These accounts are made up; the example applies the help pages cited, without reporting a test on a real account."
+        ],
+        "sources": [1, 2, 3, 4]
+      },
+      {
+        "heading": "What about UnfollowTracker?",
+        "paragraphs": [
+          "The extension never unfollows anything on its own. The panel’s Unfollow button handles a single account, after you confirm, and only if it appears in your latest complete scan; the result is updated only once Instagram confirms you no longer follow that account. There are no scheduled actions and no bulk unfollowing.",
+          "A scan reads your following and followers lists at the moment you run it, then compares account IDs. It keeps no history, so it can’t tell you which account vanished since last week. To spot a departure, keep a JSON export of your results or compare two Instagram data downloads made on different dates. Our guide on unfollowers versus non-followers covers these methods."
+        ],
+        "sources": [6, 7]
+      },
+      {
+        "heading": "Limits of this answer",
+        "paragraphs": [
+          "The explanations come from the help pages as they appeared on January 1, 2027. Instagram can change its pages, labels or removal practices, and menus differ slightly between computer and app. If your screen doesn’t match the labels quoted here, check the help pages on your own device.",
+          "This article can’t establish why one specific account left your following list: it lists the documented causes to check, in the order they are most useful."
+        ]
+      }
+    ],
+    "related": [
+      {
+        "label": "Who unfollowed me on Instagram? How to find out",
+        "route": "guides/unfollowers-vs-non-followers/"
+      },
+      {
+        "label": "Why is my Instagram follower count going down?",
+        "route": "blog/instagram-follower-count-wrong/"
+      },
+      {
+        "label": "Safe unfollow app for Instagram: what to check",
+        "route": "blog/safe-instagram-unfollow-app-checklist/"
+      }
+    ]
+  }
+}
